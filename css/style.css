@@ -137,6 +137,12 @@ body {
 	vertical-align: middle;
 }
 
+.link-icon {
+	font-size: 28px;
+	margin-right: 8px;
+	vertical-align: middle;
+}
+
 a {
 	text-decoration: none;
 	color: #fff;
@@ -391,7 +397,10 @@ table img {
 	}
 
 	.food-menu .menu-body td,
-	.breakfast-menu-body td {
+	.breakfast-menu-body td,
+	.buffet-menu .menu-body td,
+	.conference-table th,
+	.conference-table td {
 		display: table-cell !important;
 		width: auto !important;
 	}

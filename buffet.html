@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="description" content="Menu buffets, pauses café, cocktails et packs Eden Garden Resort" data-fr="Menu buffets, pauses café, cocktails et packs Eden Garden Resort" data-en="Eden Garden Resort buffet, coffee break, cocktail and package menu">
+	<title data-fr="Buffets - Eden Garden Resort" data-en="Buffets - Eden Garden Resort">Buffets - Eden Garden Resort</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+		body { background: #f3f7f8; }
+		.back-link {
+			display: inline-block;
+			background-color: #027789;
+			color: #fff;
+			padding: 10px 20px;
+			border-radius: 25px;
+			margin: 20px;
+			text-decoration: none;
+		}
+		.back-link:hover { background-color: #035d6b; }
+		.buffet-note {
+			max-width: 1100px;
+			margin: 4px auto 0;
+			padding: 0 20px;
+			color: #035d6b;
+			font-weight: 700;
+			text-align: center;
+		}
+		.food-menu-title {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+			gap: 8px;
+			padding: 12px;
+			margin: 16px 0 0;
+		}
+		.food-menu-title a {
+			display: block;
+			border: 1px solid rgba(255, 255, 255, 0.25);
+			border-radius: 10px;
+		}
+		.food-menu-title h3 {
+			margin: 0;
+			padding: 10px 8px;
+			font-size: clamp(12px, 1.7vw, 14px);
+			line-height: 1.3;
+		}
+		.buffet-page {
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 8px 16px 48px;
+		}
+		.offer-section { margin: 28px 0 4px; scroll-margin-top: 16px; }
+		.offer-section h2 {
+			color: #027789;
+			text-align: center;
+			font-size: clamp(18px, 2.4vw, 24px);
+			letter-spacing: 0.4px;
+			text-transform: uppercase;
+			margin: 0 0 14px;
+		}
+		.offer-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+			gap: 16px;
+			align-items: stretch;
+		}
+		.offer-card {
+			background: #fff;
+			border: 1px solid #d5e4e7;
+			border-radius: 16px;
+			box-shadow: 0 8px 22px rgba(2, 119, 137, 0.08);
+			overflow: hidden;
+			display: flex;
+			flex-direction: column;
+		}
+		.offer-head {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			gap: 12px;
+			background: #027789;
+			color: #fff;
+			padding: 14px 16px;
+		}
+		.offer-head h3 {
+			margin: 0;
+			font-size: 16px;
+			font-weight: 700;
+			line-height: 1.3;
+		}
+		.offer-price {
+			background: #fff;
+			color: #027789;
+			font-weight: 800;
+			border-radius: 999px;
+			padding: 6px 12px;
+			white-space: nowrap;
+			font-size: 14px;
+		}
+		.offer-badge {
+			margin: 12px 16px 0;
+			color: #035d6b;
+			background: #e7f4f6;
+			border-radius: 999px;
+			padding: 6px 12px;
+			font-size: 13px;
+			font-weight: 700;
+			align-self: flex-start;
+		}
+		.offer-group { padding: 14px 16px 6px; }
+		.offer-group h4 {
+			margin: 0 0 8px;
+			color: #027789;
+			font-size: 12px;
+			text-transform: uppercase;
+			letter-spacing: 0.4px;
+		}
+		.offer-card ul {
+			list-style: none;
+			margin: 0;
+			padding: 0 16px 16px;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+		}
+		.offer-head + ul,
+		.offer-badge + ul { padding-top: 16px; }
+		.offer-group ul { padding: 0; }
+		.offer-card li {
+			background: #f4f8f8;
+			border: 1px solid #e1ecee;
+			border-radius: 999px;
+			padding: 5px 11px;
+			font-size: 13.5px;
+			line-height: 1.35;
+			color: #1c1c1c;
+		}
+		@media (max-width: 720px) {
+			.offer-grid { grid-template-columns: 1fr; }
+			.offer-head { align-items: flex-start; }
+			.offer-price { font-size: 13px; }
+		}
+	</style>
+</head>
+<body>
+	<a href="index.html" class="back-link" data-fr="← Retour" data-en="← Back">← Retour</a>
+	<p class="buffet-note" data-fr="Tous les prix sont exprimés en BIF, toutes taxes comprises (TVAC)." data-en="All prices are in BIF, all taxes included.">Tous les prix sont exprimés en BIF, toutes taxes comprises (TVAC).</p>
+	<nav class="food-menu-title">
+		<a href="#buffets"><h3 data-fr="Buffets" data-en="Buffets">Buffets</h3></a>
+		<a href="#coffee"><h3 data-fr="Pause café" data-en="Coffee break">Pause café</h3></a>
+		<a href="#cocktails"><h3 data-fr="Cocktails" data-en="Cocktails">Cocktails</h3></a>
+		<a href="#sunset"><h3 data-fr="Sunset et business lunch" data-en="Sunset and business lunch">Sunset et business lunch</h3></a>
+		<a href="#packs"><h3 data-fr="Packs" data-en="Packages">Packs</h3></a>
+	</nav>
+	<main class="buffet-page">
+		<section class="offer-section" id="buffets">
+			<h2 data-fr="Buffets" data-en="Buffets">Buffets</h2>
+			<div class="offer-grid">
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Buffet" data-en="Buffet">Buffet</h3>
+						<span class="offer-price" data-fr="70 000 BIF" data-en="70,000 BIF">70 000 BIF</span>
+					</header>
+					<div class="offer-group">
+						<h4 data-fr="Entrées" data-en="Starters">Entrées</h4>
+						<ul><li data-fr="Salade mixte" data-en="Mixed salad">Salade mixte</li></ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat consistant" data-en="Main course">Plat consistant</h4>
+						<ul>
+							<li data-fr="Poulet grillé" data-en="Grilled chicken">Poulet grillé</li>
+							<li data-fr="Carbonade de bœuf" data-en="Beef carbonnade">Carbonade de bœuf</li>
+							<li data-fr="Riz blanc" data-en="White rice">Riz blanc</li>
+							<li data-fr="Pomme sautée" data-en="Sautéed potatoes">Pomme sautée</li>
+							<li data-fr="Bananes frites" data-en="Fried bananas">Bananes frites</li>
+							<li data-fr="Légumes mixtes" data-en="Mixed vegetables">Légumes mixtes</li>
+							<li data-fr="Haricot frais" data-en="Fresh beans">Haricot frais</li>
+							<li data-fr="Sauce provençale" data-en="Provençal sauce">Sauce provençale</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul><li data-fr="Tranches de fruits" data-en="Sliced fruit">Tranches de fruits</li></ul>
+					</div>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Buffet" data-en="Buffet">Buffet</h3>
+						<span class="offer-price" data-fr="80 000 BIF" data-en="80,000 BIF">80 000 BIF</span>
+					</header>
+					<div class="offer-group">
+						<h4 data-fr="Entrées" data-en="Starters">Entrées</h4>
+						<ul>
+							<li data-fr="Soupe de légumes" data-en="Vegetable soup">Soupe de légumes</li>
+							<li data-fr="Salade verte" data-en="Green salad">Salade verte</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat consistant" data-en="Main course">Plat consistant</h4>
+						<ul>
+							<li data-fr="Filet de sangala grillé" data-en="Grilled sangala fillet">Filet de sangala grillé</li>
+							<li data-fr="Poulet au curry" data-en="Chicken curry">Poulet au curry</li>
+							<li data-fr="Riz aux légumes" data-en="Vegetable rice">Riz aux légumes</li>
+							<li data-fr="Pommes sautées aux oignons" data-en="Sautéed potatoes with onions">Pommes sautées aux oignons</li>
+							<li data-fr="Bananes natures sauce tomate" data-en="Plain bananas with tomato sauce">Bananes natures sauce tomate</li>
+							<li data-fr="Petit pois aux carottes" data-en="Peas and carrots">Petit pois aux carottes</li>
+							<li data-fr="Lengalenga" data-en="Lengalenga">Lengalenga</li>
+							<li data-fr="Sauce meunière" data-en="Meunière sauce">Sauce meunière</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul>
+							<li data-fr="Gâteau banane" data-en="Banana cake">Gâteau banane</li>
+							<li data-fr="Salade de fruits" data-en="Fruit salad">Salade de fruits</li>
+						</ul>
+					</div>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Buffet" data-en="Buffet">Buffet</h3>
+						<span class="offer-price" data-fr="90 000 BIF" data-en="90,000 BIF">90 000 BIF</span>
+					</header>
+					<div class="offer-group">
+						<h4 data-fr="Entrées" data-en="Starters">Entrées</h4>
+						<ul>
+							<li data-fr="Soupe de légumes" data-en="Vegetable soup">Soupe de légumes</li>
+							<li data-fr="Composition salade" data-en="Salad composition">Composition salade</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat consistant" data-en="Main course">Plat consistant</h4>
+						<ul>
+							<li data-fr="Filet de capitaine aux légumes" data-en="Captain fillet with vegetables">Filet de capitaine aux légumes</li>
+							<li data-fr="Carbonade de bœuf" data-en="Beef carbonnade">Carbonade de bœuf</li>
+							<li data-fr="Poulet grillé aux oignons" data-en="Grilled chicken with onions">Poulet grillé aux oignons</li>
+							<li data-fr="Riz sauce tomate" data-en="Rice with tomato sauce">Riz sauce tomate</li>
+							<li data-fr="Pommes lyonnaises" data-en="Lyonnaise potatoes">Pommes lyonnaises</li>
+							<li data-fr="Bananes frites" data-en="Fried bananas">Bananes frites</li>
+							<li data-fr="Épinards" data-en="Spinach">Épinards</li>
+							<li data-fr="Légumes mixtes" data-en="Mixed vegetables">Légumes mixtes</li>
+							<li data-fr="Sauce provençale" data-en="Provençal sauce">Sauce provençale</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul>
+							<li data-fr="Gâteau à la vanille" data-en="Vanilla cake">Gâteau à la vanille</li>
+							<li data-fr="Gâteau au chocolat" data-en="Chocolate cake">Gâteau au chocolat</li>
+							<li data-fr="Tranches de fruits ou salade de fruits" data-en="Sliced fruit or fruit salad">Tranches de fruits ou salade de fruits</li>
+						</ul>
+					</div>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Buffet" data-en="Buffet">Buffet</h3>
+						<span class="offer-price" data-fr="100 000 BIF" data-en="100,000 BIF">100 000 BIF</span>
+					</header>
+					<div class="offer-group">
+						<h4 data-fr="Entrées" data-en="Starters">Entrées</h4>
+						<ul>
+							<li data-fr="Soupe de poulet" data-en="Chicken soup">Soupe de poulet</li>
+							<li data-fr="Salade mixte" data-en="Mixed salad">Salade mixte</li>
+							<li data-fr="Salade macaroni" data-en="Macaroni salad">Salade macaroni</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat consistant" data-en="Main course">Plat consistant</h4>
+						<ul>
+							<li data-fr="Filet de capitaine" data-en="Captain fillet">Filet de capitaine</li>
+							<li data-fr="Médaillon de bœuf sauce brune" data-en="Beef medallion with brown sauce">Médaillon de bœuf sauce brune</li>
+							<li data-fr="Poulet grillé" data-en="Grilled chicken">Poulet grillé</li>
+							<li data-fr="Riz blanc" data-en="White rice">Riz blanc</li>
+							<li data-fr="Riz aux légumes" data-en="Vegetable rice">Riz aux légumes</li>
+							<li data-fr="Pommes sautées aux oignons" data-en="Sautéed potatoes with onions">Pommes sautées aux oignons</li>
+							<li data-fr="Bananes natures" data-en="Plain bananas">Bananes natures</li>
+							<li data-fr="Légumes mixtes" data-en="Mixed vegetables">Légumes mixtes</li>
+							<li data-fr="Épinards" data-en="Spinach">Épinards</li>
+							<li data-fr="Sauce provençale" data-en="Provençal sauce">Sauce provençale</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul>
+							<li data-fr="Salade de fruits" data-en="Fruit salad">Salade de fruits</li>
+							<li data-fr="Chocolat brownie" data-en="Chocolate brownie">Chocolat brownie</li>
+							<li data-fr="Gâteau banane" data-en="Banana cake">Gâteau banane</li>
+						</ul>
+					</div>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Buffet royale" data-en="Royal buffet">Buffet royale</h3>
+						<span class="offer-price" data-fr="120 000 BIF" data-en="120,000 BIF">120 000 BIF</span>
+					</header>
+					<div class="offer-group">
+						<h4 data-fr="Entrées" data-en="Starters">Entrées</h4>
+						<ul>
+							<li data-fr="Soupe de poulet" data-en="Chicken soup">Soupe de poulet</li>
+							<li data-fr="Salade du chef" data-en="Chef's salad">Salade du chef</li>
+							<li data-fr="Composition salade" data-en="Salad composition">Composition salade</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat consistant" data-en="Main course">Plat consistant</h4>
+						<ul>
+							<li data-fr="Mukeke grillé" data-en="Grilled mukeke">Mukeke grillé</li>
+							<li data-fr="Médaillon de bœuf" data-en="Beef medallion">Médaillon de bœuf</li>
+							<li data-fr="Poulet grillé aux oignons" data-en="Grilled chicken with onions">Poulet grillé aux oignons</li>
+							<li data-fr="Riz sauté aux légumes" data-en="Sautéed vegetable rice">Riz sauté aux légumes</li>
+							<li data-fr="Riz blanc" data-en="White rice">Riz blanc</li>
+							<li data-fr="Pommes purée gratinées" data-en="Gratinéed mashed potatoes">Pommes purée gratinées</li>
+							<li data-fr="Pommes sautées aux oignons" data-en="Sautéed potatoes with onions">Pommes sautées aux oignons</li>
+							<li data-fr="Épinards" data-en="Spinach">Épinards</li>
+							<li data-fr="Légumes mixtes" data-en="Mixed vegetables">Légumes mixtes</li>
+							<li data-fr="Sauce brune" data-en="Brown sauce">Sauce brune</li>
+							<li data-fr="Sauce provençale" data-en="Provençal sauce">Sauce provençale</li>
+						</ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul>
+							<li data-fr="Chocolat brownie" data-en="Chocolate brownie">Chocolat brownie</li>
+							<li data-fr="Tarte aux fruits" data-en="Fruit tart">Tarte aux fruits</li>
+							<li data-fr="Salade de fruits de saison" data-en="Seasonal fruit salad">Salade de fruits de saison</li>
+						</ul>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="offer-section" id="coffee">
+			<h2 data-fr="Pause café" data-en="Coffee break">Pause café</h2>
+			<div class="offer-grid">
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Pause café" data-en="Coffee break">Pause café</h3>
+						<span class="offer-price" data-fr="20 000 BIF" data-en="20,000 BIF">20 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Thé noir / au lait" data-en="Black tea / with milk">Thé noir / au lait</li>
+						<li data-fr="Café" data-en="Coffee">Café</li>
+						<li data-fr="Jus frais" data-en="Fresh juice">Jus frais</li>
+						<li data-fr="Cookies" data-en="Cookies">Cookies</li>
+						<li data-fr="Gâteau banane" data-en="Banana cake">Gâteau banane</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Pause café" data-en="Coffee break">Pause café</h3>
+						<span class="offer-price" data-fr="40 000 BIF" data-en="40,000 BIF">40 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Thé noir / au lait" data-en="Black tea / with milk">Thé noir / au lait</li>
+						<li data-fr="Café" data-en="Coffee">Café</li>
+						<li data-fr="Dawa tea" data-en="Dawa tea">Dawa tea</li>
+						<li data-fr="Jus de pastèque" data-en="Watermelon juice">Jus de pastèque</li>
+						<li data-fr="Jus d'ananas" data-en="Pineapple juice">Jus d'ananas</li>
+						<li data-fr="Croque-monsieur" data-en="Croque-monsieur">Croque-monsieur</li>
+						<li data-fr="Sandwich aux légumes" data-en="Vegetable sandwich">Sandwich aux légumes</li>
+						<li data-fr="Gaufre" data-en="Waffle">Gaufre</li>
+						<li data-fr="Muffin" data-en="Muffin">Muffin</li>
+						<li data-fr="Pain gris et blanc rond" data-en="Round brown and white bread">Pain gris et blanc rond</li>
+						<li data-fr="Crêpe nature" data-en="Plain crêpe">Crêpe nature</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Pause café" data-en="Coffee break">Pause café</h3>
+						<span class="offer-price" data-fr="50 000 BIF" data-en="50,000 BIF">50 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Thé noir / au lait" data-en="Black tea / with milk">Thé noir / au lait</li>
+						<li data-fr="Café" data-en="Coffee">Café</li>
+						<li data-fr="Dawa tea" data-en="Dawa tea">Dawa tea</li>
+						<li data-fr="African tea" data-en="African tea">African tea</li>
+						<li data-fr="Jus d'ananas" data-en="Pineapple juice">Jus d'ananas</li>
+						<li data-fr="Jus de pastèque" data-en="Watermelon juice">Jus de pastèque</li>
+						<li data-fr="Croissant" data-en="Croissant">Croissant</li>
+						<li data-fr="Pain au chocolat" data-en="Pain au chocolat">Pain au chocolat</li>
+						<li data-fr="Muffin" data-en="Muffin">Muffin</li>
+						<li data-fr="Croque-monsieur" data-en="Croque-monsieur">Croque-monsieur</li>
+						<li data-fr="Sandwich aux légumes" data-en="Vegetable sandwich">Sandwich aux légumes</li>
+						<li data-fr="Gâteau banane" data-en="Banana cake">Gâteau banane</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Pause café" data-en="Coffee break">Pause café</h3>
+						<span class="offer-price" data-fr="70 000 BIF" data-en="70,000 BIF">70 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Thé noir et au lait" data-en="Black tea and tea with milk">Thé noir et au lait</li>
+						<li data-fr="Thé dawa / Dawa tea" data-en="Dawa tea">Thé dawa / Dawa tea</li>
+						<li data-fr="Thé africain / African tea" data-en="African tea">Thé africain / African tea</li>
+						<li data-fr="Jus cocktail" data-en="Cocktail juice">Jus cocktail</li>
+						<li data-fr="Jus d'ananas" data-en="Pineapple juice">Jus d'ananas</li>
+						<li data-fr="Jus de pastèque" data-en="Watermelon juice">Jus de pastèque</li>
+						<li data-fr="Croissant" data-en="Croissant">Croissant</li>
+						<li data-fr="Pain au chocolat" data-en="Pain au chocolat">Pain au chocolat</li>
+						<li data-fr="Croque-monsieur" data-en="Croque-monsieur">Croque-monsieur</li>
+						<li data-fr="Muffin" data-en="Muffin">Muffin</li>
+						<li data-fr="Pain sandwich" data-en="Sandwich bread">Pain sandwich</li>
+						<li data-fr="Samossa" data-en="Samosa">Samossa</li>
+						<li data-fr="Sandwich aux légumes" data-en="Vegetable sandwich">Sandwich aux légumes</li>
+						<li data-fr="Crêpe nature" data-en="Plain crêpe">Crêpe nature</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+		<section class="offer-section" id="cocktails">
+			<h2 data-fr="Cocktails" data-en="Cocktails">Cocktails</h2>
+			<div class="offer-grid">
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Cocktail" data-en="Cocktail">Cocktail</h3>
+						<span class="offer-price" data-fr="40 000 BIF" data-en="40,000 BIF">40 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Aile de poulet" data-en="Chicken wing">Aile de poulet</li>
+						<li data-fr="Bâtonnet de poisson" data-en="Fish stick">Bâtonnet de poisson</li>
+						<li data-fr="Samossa de bœuf" data-en="Beef samosa">Samossa de bœuf</li>
+						<li data-fr="Samossa de légumes" data-en="Vegetable samosa">Samossa de légumes</li>
+						<li data-fr="Cube de fromage" data-en="Cheese cube">Cube de fromage</li>
+						<li data-fr="Rondelle de saucisson" data-en="Sausage slice">Rondelle de saucisson</li>
+						<li data-fr="Bruschetta aux légumes" data-en="Vegetable bruschetta">Bruschetta aux légumes</li>
+						<li data-fr="Mini pizza" data-en="Mini pizza">Mini pizza</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Cocktail" data-en="Cocktail">Cocktail</h3>
+						<span class="offer-price" data-fr="50 000 BIF" data-en="50,000 BIF">50 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Mini brochette de bœuf" data-en="Mini beef skewer">Mini brochette de bœuf</li>
+						<li data-fr="Mini brochette de poulet" data-en="Mini chicken skewer">Mini brochette de poulet</li>
+						<li data-fr="Aile de poulet" data-en="Chicken wing">Aile de poulet</li>
+						<li data-fr="Bâtonnet de poisson" data-en="Fish stick">Bâtonnet de poisson</li>
+						<li data-fr="Samossa de bœuf" data-en="Beef samosa">Samossa de bœuf</li>
+						<li data-fr="Samossa de légumes" data-en="Vegetable samosa">Samossa de légumes</li>
+						<li data-fr="Cube de fromage" data-en="Cheese cube">Cube de fromage</li>
+						<li data-fr="Rondelle de saucisson" data-en="Sausage slice">Rondelle de saucisson</li>
+						<li data-fr="Bruschetta aux légumes" data-en="Vegetable bruschetta">Bruschetta aux légumes</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Cocktail" data-en="Cocktail">Cocktail</h3>
+						<span class="offer-price" data-fr="60 000 BIF" data-en="60,000 BIF">60 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Mini brochette de bœuf" data-en="Mini beef skewer">Mini brochette de bœuf</li>
+						<li data-fr="Mini brochette de poulet" data-en="Mini chicken skewer">Mini brochette de poulet</li>
+						<li data-fr="Ndagala frais grillé" data-en="Fresh grilled ndagala">Ndagala frais grillé</li>
+						<li data-fr="Aile de poulet" data-en="Chicken wing">Aile de poulet</li>
+						<li data-fr="Bâtonnet de poisson" data-en="Fish stick">Bâtonnet de poisson</li>
+						<li data-fr="Samossa de bœuf" data-en="Beef samosa">Samossa de bœuf</li>
+						<li data-fr="Samossa de légumes" data-en="Vegetable samosa">Samossa de légumes</li>
+						<li data-fr="Rondelle de saucisson" data-en="Sausage slice">Rondelle de saucisson</li>
+						<li data-fr="Bruschetta aux légumes" data-en="Vegetable bruschetta">Bruschetta aux légumes</li>
+						<li data-fr="Mini pizza" data-en="Mini pizza">Mini pizza</li>
+						<li data-fr="Toast au thon" data-en="Tuna toast">Toast au thon</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Cocktail" data-en="Cocktail">Cocktail</h3>
+						<span class="offer-price" data-fr="70 000 BIF" data-en="70,000 BIF">70 000 BIF</span>
+					</header>
+					<ul>
+						<li data-fr="Mini brochette de poisson" data-en="Mini fish skewer">Mini brochette de poisson</li>
+						<li data-fr="Mini brochette de bœuf" data-en="Mini beef skewer">Mini brochette de bœuf</li>
+						<li data-fr="Mini brochette de poulet" data-en="Mini chicken skewer">Mini brochette de poulet</li>
+						<li data-fr="Aile de poulet" data-en="Chicken wing">Aile de poulet</li>
+						<li data-fr="Bâtonnet de poisson" data-en="Fish stick">Bâtonnet de poisson</li>
+						<li data-fr="Samossa de bœuf" data-en="Beef samosa">Samossa de bœuf</li>
+						<li data-fr="Samossa de légumes" data-en="Vegetable samosa">Samossa de légumes</li>
+						<li data-fr="Boulette de bœuf" data-en="Beef meatball">Boulette de bœuf</li>
+						<li data-fr="Cubes de fromage" data-en="Cheese cubes">Cubes de fromage</li>
+						<li data-fr="Bruschetta aux légumes" data-en="Vegetable bruschetta">Bruschetta aux légumes</li>
+						<li data-fr="Mini pizza" data-en="Mini pizza">Mini pizza</li>
+						<li data-fr="Brochette de fruits" data-en="Fruit skewer">Brochette de fruits</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+		<section class="offer-section" id="sunset">
+			<h2 data-fr="Sunset et business lunch" data-en="Sunset and business lunch">Sunset et business lunch</h2>
+			<div class="offer-grid">
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Sunset menu, par personne" data-en="Sunset menu, per person">Sunset menu, par personne</h3>
+						<span class="offer-price" data-fr="200 000 BIF" data-en="200,000 BIF">200 000 BIF</span>
+					</header>
+					<div class="offer-group">
+						<h4 data-fr="Entrées" data-en="Starters">Entrées</h4>
+						<ul><li data-fr="Salade ou soupe" data-en="Salad or soup">Salade ou soupe</li></ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat" data-en="Main course">Plat</h4>
+						<ul><li data-fr="Viande rouge ou blanche, filet de capitaine ou plat végétarien" data-en="Red or white meat, captain fillet, or a vegetarian dish">Viande rouge ou blanche, filet de capitaine ou plat végétarien</li></ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul><li data-fr="Salade de fruits ou gâteau" data-en="Fruit salad or cake">Salade de fruits ou gâteau</li></ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Boisson incluse" data-en="Drink included">Boisson incluse</h4>
+						<ul><li data-fr="Verre de vin, bière, limonade, eau ou jus frais" data-en="Glass of wine, beer, lemonade, water or fresh juice">Verre de vin, bière, limonade, eau ou jus frais</li></ul>
+					</div>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Menu business lunch" data-en="Business lunch menu">Menu business lunch</h3>
+						<span class="offer-price" data-fr="100 000 BIF" data-en="100,000 BIF">100 000 BIF</span>
+					</header>
+					<p class="offer-badge" data-fr="12 h – 14 h, du lundi au vendredi" data-en="12:00–14:00, Monday to Friday">12 h – 14 h, du lundi au vendredi</p>
+					<div class="offer-group">
+						<h4 data-fr="Entrée" data-en="Starter">Entrée</h4>
+						<ul><li data-fr="Salade ou soupe" data-en="Salad or soup">Salade ou soupe</li></ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Plat" data-en="Main course">Plat</h4>
+						<ul><li data-fr="Viande rouge ou blanche, filet de capitaine ou plat végétarien" data-en="Red or white meat, captain fillet, or a vegetarian dish">Viande rouge ou blanche, filet de capitaine ou plat végétarien</li></ul>
+					</div>
+					<div class="offer-group">
+						<h4 data-fr="Desserts" data-en="Desserts">Desserts</h4>
+						<ul><li data-fr="Salade de fruits ou gâteau" data-en="Fruit salad or cake">Salade de fruits ou gâteau</li></ul>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="offer-section" id="packs">
+			<h2 data-fr="Packs" data-en="Packages">Packs</h2>
+			<div class="offer-grid">
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Menu pack intime" data-en="Intimate package menu">Menu pack intime</h3>
+					</header>
+					<ul>
+						<li data-fr="Espace" data-en="Venue">Espace</li>
+						<li data-fr="Viande rouge ou blanche ou poisson, avec accompagnements" data-en="Red or white meat, or fish, with sides">Viande rouge ou blanche ou poisson, avec accompagnements</li>
+						<li data-fr="1 boisson" data-en="1 drink">1 boisson</li>
+						<li data-fr="Décoration de base" data-en="Basic decoration">Décoration de base</li>
+						<li data-fr="Sonorisation et micro" data-en="Sound system and microphone">Sonorisation et micro</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Menu pack prestige" data-en="Prestige package menu">Menu pack prestige</h3>
+					</header>
+					<ul>
+						<li data-fr="Espace" data-en="Venue">Espace</li>
+						<li data-fr="Buffet 3 viandes" data-en="Buffet with 3 meats">Buffet 3 viandes</li>
+						<li data-fr="Décoration florale" data-en="Floral decoration">Décoration florale</li>
+						<li data-fr="Gâteau" data-en="Cake">Gâteau</li>
+						<li data-fr="TV pour les publicités" data-en="TV for advertisements">TV pour les publicités</li>
+					</ul>
+				</article>
+				<article class="offer-card">
+					<header class="offer-head">
+						<h3 data-fr="Pack enfant" data-en="Children's package">Pack enfant</h3>
+					</header>
+					<ul>
+						<li data-fr="Espace jeux d'enfant et piscine" data-en="Children's play area and pool">Espace jeux d'enfant et piscine</li>
+						<li data-fr="Menu enfant complet" data-en="Full children's menu">Menu enfant complet</li>
+						<li data-fr="Encadreur enfants" data-en="Children's supervisor">Encadreur enfants</li>
+						<li data-fr="Animateur Eden" data-en="Eden host">Animateur Eden</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+	</main>
+	<script src="js/lang.js"></script>
+</body>
+</html>

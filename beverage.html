@@ -3,8 +3,8 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<meta name="description" content="Eden Garden Resort - Beverage Menu">
-	<title>BEVERAGE MENU - Eden Garden Resort</title>
+	<meta name="description" content="Carte des boissons Eden Garden Resort 2027" data-fr="Carte des boissons Eden Garden Resort 2027" data-en="Eden Garden Resort beverage menu 2027">
+	<title data-fr="Carte des boissons 2027 - Eden Garden Resort" data-en="Beverage menu 2027 - Eden Garden Resort">Carte des boissons 2027 - Eden Garden Resort</title>
 	<link rel="stylesheet" type="text/css" href="css/style.css">
 	<style>
 		.back-link {
@@ -15,11 +15,8 @@
 			border-radius: 25px;
 			margin: 20px;
 			text-decoration: none;
-			transition: background-color 0.3s ease;
 		}
-		.back-link:hover {
-			background-color: #035d6b;
-		}
+		.back-link:hover { background-color: #035d6b; }
 		.food-menu-title {
 			display: grid;
 			grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -38,33 +35,27 @@
 			font-size: clamp(12px, 1.7vw, 14px);
 			line-height: 1.3;
 		}
-		.menu-anchor {
-			display: block;
-			scroll-margin-top: 12px;
-		}
-		html {
-			scroll-behavior: smooth;
-		}
-		.food-menu .menu-body table {
+		.menu-anchor { display: block; scroll-margin-top: 12px; }
+		html { scroll-behavior: smooth; }
+		.food-menu .menu-body table,
+		.breakfast-menu-body table {
 			width: 100%;
 			border-collapse: collapse;
 		}
-		.food-menu .menu-body td {
+		.food-menu .menu-body td,
+		.breakfast-menu-body td {
 			padding: 12px 10px;
 			vertical-align: middle;
 		}
-		.food-menu .menu-body td.item-name {
-			width: 68%;
-			font-weight: 500;
-		}
-		.food-menu .menu-body td.item-price {
+		td.item-name { width: 68%; font-weight: 500; }
+		td.item-price {
 			width: 32%;
 			text-align: right;
 			font-weight: 700;
 			color: #027789;
 			white-space: nowrap;
 		}
-		.food-menu .menu-body td.section-title {
+		td.section-title {
 			background: #f4f7f8;
 			color: #027789;
 			font-weight: 700;
@@ -72,2265 +63,1043 @@
 			text-align: center;
 			letter-spacing: 0.3px;
 		}
+		.breakfast-menu-body {
+			padding: 20px;
+			max-width: 1200px;
+			margin: 0 auto;
+		}
 		@media (max-width: 768px) {
 			.food-menu .menu-body td,
-			.food-menu .menu-body th {
-				display: table-cell !important;
-				width: auto !important;
-			}
-			.food-menu .menu-body td {
-				padding: 10px 8px;
-				font-size: 14px;
-			}
-			.food-menu .menu-body td.item-price {
-				font-size: 13px;
-			}
+			.breakfast-menu-body td { padding: 10px 8px; font-size: 14px; }
+			td.item-price { font-size: 13px; white-space: normal; }
 		}
+
 	</style>
 </head>
 <body>
-	<a href="index.html" class="back-link">← Retour / Back</a>
+	<a href="index.html" class="back-link" data-fr="← Retour" data-en="← Back">← Retour</a>
 	<div>
 		<div class="food-menu-title">
-			<a href="#beers">
+			<a href="#waters">
 				<div>
-					<h3>NOS BIERRES / BEERS</h3>
+					<h3 data-fr="Limonades, eaux et jus" data-en="Lemonades, waters and juices">Limonades, eaux et jus</h3>
 				</div>
 			</a>
-			<a href="#energydrinks">
+			<a href="#beers">
 				<div>
-					<h3>NOS BOISSONS ENERGETIQUES / ENERGY DRINKS</h3>
+					<h3 data-fr="Bières" data-en="Beers">Bières</h3>
 				</div>
 			</a>
 			<a href="#softdrinks">
 				<div>
-					<h3>NOS BOISSONS SANS ALCOOL / SOFT DRINKS</h3>
-				</div>
-			</a>
-			<a href="#waters">
-				<div>
-					<h3>NOS LIMONADES ET EAUX / LEMONADES AND WATERS</h3>
-				</div>
-			</a>
-			<a href="#juice">
-				<div>
-					<h3>NOS JUS / JUICE</h3>
-				</div>
-			</a>
-			<a href="#whitewines">
-				<div>
-					<h3>NOS VINS BLANCS / WHITE WINES</h3>
-				</div>
-			</a>
-			<a href="#vinroses">
-				<div>
-					<h3>NOS VINS ROSES / ROSE WINES</h3>
-				</div>
-			</a>
-			<a href="#redwines">
-				<div>
-					<h3>NOS VINS ROUGES / RED WINES</h3>
-				</div>
-			</a>
-			<a href="#sparklingwines">
-				<div>
-					<h3>NOS VINS MOUSSEUX / SPARKLING WINES</h3>
-				</div>
-			</a>
-			<a href="#freealcohol">
-				<div>
-					<h3>SANS ALCOOL / FREE ALCOHOL</h3>
-				</div>
-			</a>
-			<a href="#champagne">
-				<div>
-					<h3>NOS CHAMPAGNES | CHAMPAGNE</h3>
+					<h3 data-fr="Sans alcool et énergétiques" data-en="Soft and energy drinks">Sans alcool et énergétiques</h3>
 				</div>
 			</a>
 			<a href="#aperitifs">
 				<div>
-					<h3>NOS APERITIFS / APERITIFS</h3>
+					<h3 data-fr="Apéritifs" data-en="Aperitifs">Apéritifs</h3>
 				</div>
 			</a>
 			<a href="#rhums">
 				<div>
-					<h3>NOS RHUMS / RUMS</h3>
+					<h3 data-fr="Rhums" data-en="Rums">Rhums</h3>
 				</div>
 			</a>
 			<a href="#liqueurs">
 				<div>
-					<h3>NOS LIQUEURS / LIQUEURS</h3>
+					<h3 data-fr="Liqueurs" data-en="Liqueurs">Liqueurs</h3>
 				</div>
 			</a>
 			<a href="#vodka">
 				<div>
-					<h3>NOS VODKAS / VODKAS</h3>
+					<h3 data-fr="Vodkas" data-en="Vodkas">Vodkas</h3>
 				</div>
 			</a>
 			<a href="#gin">
 				<div>
-					<h3>NOS GINS / GINS</h3>
+					<h3 data-fr="Gins" data-en="Gins">Gins</h3>
 				</div>
 			</a>
 			<a href="#tequila">
 				<div>
-					<h3>NOS TEQUILAS / TEQUILAS</h3>
-				</div>
-			</a>
-			<a href="#cognac">
-				<div>
-					<h3>NOS COGNACS / COGNACS</h3>
+					<h3 data-fr="Tequila" data-en="Tequila">Tequila</h3>
 				</div>
 			</a>
 			<a href="#whisky">
 				<div>
-					<h3>NOS WHISKIES / WHISKIES</h3>
+					<h3 data-fr="Whiskies" data-en="Whiskies">Whiskies</h3>
 				</div>
 			</a>
 			<a href="#singlemalt">
 				<div>
-					<h3>NOS SINGLE MALT / SINGLE MALTS</h3>
+					<h3 data-fr="Single malts" data-en="Single malts">Single malts</h3>
+				</div>
+			</a>
+			<a href="#cognac">
+				<div>
+					<h3 data-fr="Cognacs" data-en="Cognacs">Cognacs</h3>
+				</div>
+			</a>
+			<a href="#whitewines">
+				<div>
+					<h3 data-fr="Vins blancs" data-en="White wines">Vins blancs</h3>
+				</div>
+			</a>
+			<a href="#germanwines">
+				<div>
+					<h3 data-fr="Vins allemands" data-en="German wines">Vins allemands</h3>
+				</div>
+			</a>
+			<a href="#redwines">
+				<div>
+					<h3 data-fr="Vins rouges" data-en="Red wines">Vins rouges</h3>
+				</div>
+			</a>
+			<a href="#champagne">
+				<div>
+					<h3 data-fr="Champagnes" data-en="Champagnes">Champagnes</h3>
+				</div>
+			</a>
+			<a href="#sparklingwines">
+				<div>
+					<h3 data-fr="Vins mousseux avec alcool" data-en="Sparkling wines with alcohol">Vins mousseux avec alcool</h3>
+				</div>
+			</a>
+			<a href="#freealcohol">
+				<div>
+					<h3 data-fr="Mousseux sans alcool" data-en="Alcohol-free sparkling">Mousseux sans alcool</h3>
 				</div>
 			</a>
 			<a href="#cocktails">
 				<div>
-					<h3>NOS COCKTAILS / COCKTAILS</h3>
+					<h3 data-fr="Cocktails alcoolisés" data-en="Alcoholic cocktails">Cocktails alcoolisés</h3>
+				</div>
+			</a>
+			<a href="#mocktails">
+				<div>
+					<h3 data-fr="Cocktails sans alcool" data-en="Alcohol-free cocktails">Cocktails sans alcool</h3>
 				</div>
 			</a>
 		</div>
 		<div class="food-menu">
 			<div class="menu-body">
-					<table>
-						
-    <tr id="waters">
-        <td><span id="juice"></span>Limonades, Eaux Et Jus</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Fanta 33cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Fruito 33cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Eau Vitalo 33cl</td>
-        <td> 7,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Eau Pétillante 40cl</td>
-        <td> 7,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Eau Plate 50cl</td>
-        <td> 7,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus Passion 33cl</td>
-        <td> 7,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="beers">
-        <td> Bières/Beers</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Heineken 33cl</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Smirnoff Ice En Bouteille 30cl</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Smirnoff Ice En Canette 25cl</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gatao 25cl</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Leffe Blonde Ou Brune 33cl</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Stella Artois 33cl</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Serengeti Premium Lager 33cl</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tsingtao Premium Lager 33cl</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Corona Extra 33cl</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Savana</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pearl River Lager Beer</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amstel 65cl</td>
-        <td> 17,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amstel Royale 50cl</td>
-        <td> 17,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amstel Bock 33cl</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Primus 72cl</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amstel Bright 65cl</td>
-        <td> 12,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amstel 50cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amstel Bright 50cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Primus 50cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soma Burundi 50cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Basembe</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Buryohe 50cl</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="softdrinks">
-        <td><span id="energydrinks"></span>Sans Alcool Et Energetiques</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Red Bull 25cl</td>
-        <td> 22,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Bavaria En Canette50cl</td>
-        <td> 18,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="aperitifs">
-        <td>Nos Apperitifs</td>
-        <td>Godet</td>
-        <td>Bouteille</td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Ricard</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Campari</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Martini Rouge Ou Blanc</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Porto Rouge Ou Blanc</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="rhums">
-        <td>Nos Rhums</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Bacardi Blanc</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Captain Morgan</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Socaro</td>
-        <td> 20,000 </td>
-        <td> 350,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="liqueurs">
-        <td>Nos Liqueurs</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Bailey’s</td>
-        <td> 35,000 </td>
-        <td> 600,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jagermeister</td>
-        <td> 30,000 </td>
-        <td> 550,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Amarula 1l</td>
-        <td> 30,000 </td>
-        <td> 550,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Malibu</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Cointreau</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Triple Sec</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Creme De Cassis</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="vodka">
-        <td>Nos Vodka</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Absolut Citron</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Absolut Vodka</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Stolichianay</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Smirniff Rouge Ou Bleu</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="gin">
-        <td>Nos Gins</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gin Gordon’s</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Bombay Sapphire</td>
-        <td> 25,000 </td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="tequila">
-        <td>Tequila</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tequila Camino</td>
-        <td> 25,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="whisky">
-        <td>Nos Whisky</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chivas Raegal 18ans</td>
-        <td> 70,000 </td>
-        <td> 1,350,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gold Label Johnnie Walker 1l</td>
-        <td> 50,000 </td>
-        <td> 900,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chivas Regal 12ans</td>
-        <td> 30,000 </td>
-        <td> 800,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Black Label Johnnie Walker</td>
-        <td> 30,000 </td>
-        <td> 750,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Double Black Johnnie Walker</td>
-        <td> 30,000 </td>
-        <td> 750,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jack Daniel’s</td>
-        <td> 30,000 </td>
-        <td> 750,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jack Daniel’s Honney</td>
-        <td></td>
-        <td> 750,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Red Label Johnnie Walker</td>
-        <td> 30,000 </td>
-        <td> 650,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>J&amp;B</td>
-        <td> 30,000 </td>
-        <td> 650,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jameson Irish Whisky</td>
-        <td> 30,000 </td>
-        <td> 650,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gold Label Johnnie Walker 20cl</td>
-        <td></td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="singlemalt">
-        <td>Nos Singles Malt</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Glenfiddich 18 Ans</td>
-        <td> 70,000 </td>
-        <td> 1,300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Glenfiddich 12 Ans</td>
-        <td> 45,000 </td>
-        <td> 800,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="cognac">
-        <td>Nos Cognacs</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Henessy Vsop</td>
-        <td> 70,000 </td>
-        <td> 1,300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Martel Vsop</td>
-        <td> 50,000 </td>
-        <td> 1,100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Courvoisier Cognac V.S</td>
-        <td> 50,000 </td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Henessy Vs</td>
-        <td> 45,000 </td>
-        <td> 800,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Remy Martin</td>
-        <td> 45,000 </td>
-        <td> 800,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Martel Vs</td>
-        <td> 40,000 </td>
-        <td> 750,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Grand Marnier</td>
-        <td> 20,000 </td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="whitewines">
-        <td>Vins Blancs/White Wines</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château De Callac Prestige 2018</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Couhins Pessac 2021</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Lespault Martillac 2020 Blanc</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Les Clefs De Terre Dieu Chardonnay Blanc</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Des Anges Sauvignon Blanc 2021</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Dieu Sauvignon Blanc</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Cabochon Du Sud Chardonnay 2022</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Calvet Chardonnay 2022 Blanc</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Louis Eschenauer Cabernet Sauvignon</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gatao - 75cl</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pierre Rivière Chardonnay</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Verre De Vin Maison Blanc</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Vins Allemands / Germany Wines</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Barrique (Spätburgunder)</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Classic</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Dornfelder</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Elbling Filius</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Elbling Trocken</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Riesling Trocken</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zilliken Roter Elbling Trocken</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="redwines">
-        <td>Vins Rouges/Red Wines</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Gruaud Larose 2006 Saint Julien Grand Cru</td>
-        <td> 2,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Haut Piquat Saint-Emilion Lussac 2006 - 75cl</td>
-        <td> 700,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Fiole Du Pape</td>
-        <td> 700,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau La Tour Carnet rouge 2018</td>
-        <td> 700,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau Ormes de Pez 2011</td>
-        <td> 700,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau FRANC les CERISISERS Cotes de francs 2002</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau HAUT PIQUAT Lussac Saint Emillion 2006</td>
-        <td> 700,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau HAUT PIQUAT Lussac Saint Emillion 2008</td>
-        <td> 600,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau HAUT PIQUAT Lussac Saint Emillion 2010</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau HAUT PIQUAT Lussac Saint Emillion 2009</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>La FLEUR de chateau HAUT PIQUAT Lussac Saint Emillion 2016</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chateau de CALLAC Prestige 2018</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Fugue De Nenin 2019</td>
-        <td> 550,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Haut Piquat Saint-Emilion Lussac 2019</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Seigneurs De Ségur  Lussac Saint-Emillion - 2021</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Bessan Ségur Médoc 2013</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Bourgogne Pinot Noir 2019</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Cantenac Margaux 2019</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Du Glana 2018</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Des Collines 2018 Médoc</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Carbonieux Grand Cru</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château De Callac Prestige 2018</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Franck Phelan Saint-Estèphe 2016</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Les Carregardes Médoc</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Maucaillou Moulis 2018</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Rieussec Bordeaux Blanc 2016</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Saint Michel Sauternes</td>
-        <td> 500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Domaine Bosquet Pinot Noir Crd Igp</td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salento Primitivo</td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Primitivo Di Manduria</td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Rochet Mazet Cabernet Sauvignon</td>
-        <td> 350,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Calvet Cabernet Sauvignon Rouge</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Saint Chinian Rochet Mazet</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Côtes Du Rhône</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Les Clefs De Terre Dieu Syrah Rouge</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Dieu Merlot Syrah Rouge</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Des Anges Cabernet Sauvignon Rouge 2022</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Dieu Merlot Syrah Rouge</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Des Anges Merlot 2021</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Terre Des Anges Merlot 2023</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Bel-Air Bordeaux Superieur</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Château Haut Pavarie</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>B&amp;G Merlot Reserve Wine</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>terrois de saint-jacques bordeaux 2019</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>larguillet bordeaux 2021</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>chateau haut mouleyre bordeaux 2020</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gatao 75cl</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Verre De Vin Maison Rouge</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Champagnes Et Vins Mousseux/Champagnes And Sparkling Wines</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="champagne">
-        <td>Champagnes</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Champagne Brut Dom Pérignon</td>
-        <td> 3,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Grand Siècle</td>
-        <td> 2,600,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Ruinart Blanc</td>
-        <td> 1,500,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Veuve Clicquot</td>
-        <td> 1,200,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Taittinger Millésime</td>
-        <td> 1,200,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Moët &amp; Chandon Ice</td>
-        <td> 1,100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Moët &amp; Chandon Nectar</td>
-        <td> 1,100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gimonnet Gonet</td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Moët &amp; Chandon Impérial</td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Moët &amp; Chandon Rosé</td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Laurent Perrier</td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Taittinger Cuvée Prestige</td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Taittinger Nocturne</td>
-        <td> 1,000,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="sparklingwines">
-        <td>Vins Mousseux </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Avec Alcool</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Prosecco</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Freixenet</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kraemer Brut</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kraemer Demi-Sec</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Alita Sweet</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gatao</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Alita Chardonnay</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="freealcohol">
-        <td>Sans Alcool</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Alita Livi</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jc Le Roux</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Heaven Vin Blanc</td>
-        <td> 200,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Heaven Vin Rouge</td>
-        <td> 200,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr id="cocktails">
-        <td>Nos Cocktails  Alcoolises</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sangria Carafe( Red Wine Rhum,Tequilla Et Triple Sec)</td>
-        <td> 200,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Long Island(Vodka, Tequila, Gin, Rhum Blanc, Triple Sec Et Coca Cola)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Eden Garden Cocktail( Campari, Gin, Vodka, Cointreau, Jus De Passion, Et Grenadine)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sex On The Beach( Rhum, Vodka, Gin, Jus De Passion, Et Grenadine)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kir Simple(Vin Blanc, Et Crème De Cassis)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Zombie(Rhum, Cointreau, Gin Et Jus De Passion)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pinacolada(Rhum, Lait De Noix De Coco, Et Jus D’ananas Frais)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>White Russian(Vodka, Kalhua, Bailey’s)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Black Russian(Vodka, Kalhua Et Crème De Cassis)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Mojito(Rhum Blanc, Eau Pétillante, Menthe, Citron Et Sirop De Sucre)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Margarita( Tequila, Cointreau Et Jus De Citron)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Cosmopolitan(Vodka,Cointreau,Jus De Citron,Et Grenadine)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>B52( Khalua,Baileys Et Cointreau)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jagger  Bomb( Jagger Meista, Red Bull)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Panache(Bière, Sprite Et Grenadine)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tequila Sunrise(Tequila, Jus De Passion, Citron Et Grenadine)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Cuba Libre(Rhum Blanc, Jus De Citron Et Coca Cola)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Lemon Drop(Cointreau, Vodka, Et Jus De Citron)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kamikaze( Vodka, Cointreau Et Jus De Citron)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Margarita Frozen A La Fraise( Tequila, Cointreau, Fraise Et Citron)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Negroni( Campari, Martini)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Cocktails Sans Alcool</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sweet Red ( Jus De Passion, Grenadine Et Cubes De Glaçons)</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Virgin Mojito( Eau Pétillante, Sprite, Menthe Et Jus De Citron)</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pinacolada(Lait De Noix De Coco, Jus D’ananas Frais Et Glaçons)</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kasuku(Jus De Passion , Et Grenadine)</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-					</table>
-				</div>
+				<table>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="waters"></span>
+						<span data-fr="Limonades, eaux et jus" data-en="Lemonades, waters and juices">Limonades, eaux et jus</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Fanta 33 cl" data-en="Fanta 33 cl">Fanta 33 cl</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Fruito 33 cl" data-en="Fruito 33 cl">Fruito 33 cl</td>
+					<td class="item-price" data-fr="12,000 FBU" data-en="12,000 FBU">12,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Eau Vitalo 33 cl" data-en="Vitalo water 33 cl">Eau Vitalo 33 cl</td>
+					<td class="item-price" data-fr="7,000 FBU" data-en="7,000 FBU">7,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Eau pétillante 40 cl" data-en="Sparkling water 40 cl">Eau pétillante 40 cl</td>
+					<td class="item-price" data-fr="7,000 FBU" data-en="7,000 FBU">7,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Eau plate 50 cl" data-en="Still water 50 cl">Eau plate 50 cl</td>
+					<td class="item-price" data-fr="7,000 FBU" data-en="7,000 FBU">7,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus passion 33 cl" data-en="Passion juice 33 cl">Jus passion 33 cl</td>
+					<td class="item-price" data-fr="7,000 FBU" data-en="7,000 FBU">7,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="beers"></span>
+						<span data-fr="Bières" data-en="Beers">Bières</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Heineken 33 cl" data-en="Heineken 33 cl">Heineken 33 cl</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Smirnoff Ice en bouteille 30 cl" data-en="Smirnoff Ice bottle 30 cl">Smirnoff Ice en bouteille 30 cl</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Smirnoff Ice en canette 25 cl" data-en="Smirnoff Ice can 25 cl">Smirnoff Ice en canette 25 cl</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gatao 25 cl" data-en="Gatao 25 cl">Gatao 25 cl</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Leffe blonde ou brune 33 cl" data-en="Leffe blonde or brown 33 cl">Leffe blonde ou brune 33 cl</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Stella Artois 33 cl" data-en="Stella Artois 33 cl">Stella Artois 33 cl</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Serengeti Premium Lager 33 cl" data-en="Serengeti Premium Lager 33 cl">Serengeti Premium Lager 33 cl</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Savana" data-en="Savana">Savana</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amstel 65 cl" data-en="Amstel 65 cl">Amstel 65 cl</td>
+					<td class="item-price" data-fr="17,000 FBU" data-en="17,000 FBU">17,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Primus Star 72 cl" data-en="Primus Star 72 cl">Primus Star 72 cl</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Primus Star 50 cl" data-en="Primus Star 50 cl">Primus Star 50 cl</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amstel Royale 50 cl" data-en="Amstel Royale 50 cl">Amstel Royale 50 cl</td>
+					<td class="item-price" data-fr="17,000 FBU" data-en="17,000 FBU">17,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amstel Bock 33 cl" data-en="Amstel Bock 33 cl">Amstel Bock 33 cl</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Primus 72 cl" data-en="Primus 72 cl">Primus 72 cl</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Basembi" data-en="Basembi">Basembi</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amstel Bright 65 cl" data-en="Amstel Bright 65 cl">Amstel Bright 65 cl</td>
+					<td class="item-price" data-fr="12,000 FBU" data-en="12,000 FBU">12,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amstel 50 cl" data-en="Amstel 50 cl">Amstel 50 cl</td>
+					<td class="item-price" data-fr="12,000 FBU" data-en="12,000 FBU">12,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amstel Bright 50 cl" data-en="Amstel Bright 50 cl">Amstel Bright 50 cl</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Primus 50 cl" data-en="Primus 50 cl">Primus 50 cl</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soma Burundi 50 cl" data-en="Soma Burundi 50 cl">Soma Burundi 50 cl</td>
+					<td class="item-price" data-fr="12,000 FBU" data-en="12,000 FBU">12,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Skol 33 cl" data-en="Skol 33 cl">Skol 33 cl</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Buryohe 50 cl" data-en="Buryohe 50 cl">Buryohe 50 cl</td>
+					<td class="item-price" data-fr="12,000 FBU" data-en="12,000 FBU">12,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="softdrinks"></span>
+						<span data-fr="Sans alcool et énergétiques" data-en="Soft and energy drinks">Sans alcool et énergétiques</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Red Bull 25 cl" data-en="Red Bull 25 cl">Red Bull 25 cl</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Bavaria en canette 50 cl" data-en="Bavaria can 50 cl">Bavaria en canette 50 cl</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="aperitifs"></span>
+						<span data-fr="Apéritifs" data-en="Aperitifs">Apéritifs</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Ricard" data-en="Ricard">Ricard</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 400,000 FBU bouteille" data-en="25,000 FBU glass / 400,000 FBU bottle">25,000 FBU godet / 400,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Campari" data-en="Campari">Campari</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 400,000 FBU bouteille" data-en="25,000 FBU glass / 400,000 FBU bottle">25,000 FBU godet / 400,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Martini rouge ou blanc" data-en="Martini red or white">Martini rouge ou blanc</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 400,000 FBU bouteille" data-en="25,000 FBU glass / 400,000 FBU bottle">25,000 FBU godet / 400,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Porto rouge ou blanc" data-en="Port red or white">Porto rouge ou blanc</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 400,000 FBU bouteille" data-en="25,000 FBU glass / 400,000 FBU bottle">25,000 FBU godet / 400,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="rhums"></span>
+						<span data-fr="Rhums" data-en="Rums">Rhums</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Bacardi blanc" data-en="Bacardi white">Bacardi blanc</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Captain Morgan" data-en="Captain Morgan">Captain Morgan</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 500,000 FBU bouteille" data-en="30,000 FBU glass / 500,000 FBU bottle">30,000 FBU godet / 500,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Socaro" data-en="Socaro">Socaro</td>
+					<td class="item-price" data-fr="20,000 FBU godet / 350,000 FBU bouteille" data-en="20,000 FBU glass / 350,000 FBU bottle">20,000 FBU godet / 350,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="liqueurs"></span>
+						<span data-fr="Liqueurs" data-en="Liqueurs">Liqueurs</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Bailey&#x27;s" data-en="Bailey&#x27;s">Bailey&#x27;s</td>
+					<td class="item-price" data-fr="35,000 FBU godet / 600,000 FBU bouteille" data-en="35,000 FBU glass / 600,000 FBU bottle">35,000 FBU godet / 600,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jägermeister" data-en="Jägermeister">Jägermeister</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 550,000 FBU bouteille" data-en="30,000 FBU glass / 550,000 FBU bottle">30,000 FBU godet / 550,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Amarula 1 L" data-en="Amarula 1 L">Amarula 1 L</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 550,000 FBU bouteille" data-en="30,000 FBU glass / 550,000 FBU bottle">30,000 FBU godet / 550,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Malibu" data-en="Malibu">Malibu</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 500,000 FBU bouteille" data-en="25,000 FBU glass / 500,000 FBU bottle">25,000 FBU godet / 500,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cointreau" data-en="Cointreau">Cointreau</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 600,000 FBU bouteille" data-en="25,000 FBU glass / 600,000 FBU bottle">25,000 FBU godet / 600,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Triple Sec" data-en="Triple Sec">Triple Sec</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Crème de cassis" data-en="Crème de cassis">Crème de cassis</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="vodka"></span>
+						<span data-fr="Vodkas" data-en="Vodkas">Vodkas</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Absolut Citron" data-en="Absolut Citron">Absolut Citron</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Absolut Vodka" data-en="Absolut Vodka">Absolut Vodka</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Stolichnaya" data-en="Stolichnaya">Stolichnaya</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Smirnoff rouge ou bleu" data-en="Smirnoff red or blue">Smirnoff rouge ou bleu</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 450,000 FBU bouteille" data-en="25,000 FBU glass / 450,000 FBU bottle">25,000 FBU godet / 450,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="gin"></span>
+						<span data-fr="Gins" data-en="Gins">Gins</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gin Gordon&#x27;s" data-en="Gordon&#x27;s Gin">Gin Gordon&#x27;s</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 500,000 FBU bouteille" data-en="25,000 FBU glass / 500,000 FBU bottle">25,000 FBU godet / 500,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gin Window" data-en="Window Gin">Gin Window</td>
+					<td class="item-price" data-fr="20,000 FBU godet / 350,000 FBU bouteille" data-en="20,000 FBU glass / 350,000 FBU bottle">20,000 FBU godet / 350,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Bombay Sapphire" data-en="Bombay Sapphire">Bombay Sapphire</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 500,000 FBU bouteille" data-en="25,000 FBU glass / 500,000 FBU bottle">25,000 FBU godet / 500,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="tequila"></span>
+						<span data-fr="Tequila" data-en="Tequila">Tequila</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tequila Camino" data-en="Camino tequila">Tequila Camino</td>
+					<td class="item-price" data-fr="25,000 FBU godet / 550,000 FBU bouteille" data-en="25,000 FBU glass / 550,000 FBU bottle">25,000 FBU godet / 550,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="whisky"></span>
+						<span data-fr="Whiskies" data-en="Whiskies">Whiskies</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gold Label Johnnie Walker 1 L" data-en="Johnnie Walker Gold Label 1 L">Gold Label Johnnie Walker 1 L</td>
+					<td class="item-price" data-fr="50,000 FBU godet / 900,000 FBU bouteille" data-en="50,000 FBU glass / 900,000 FBU bottle">50,000 FBU godet / 900,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chivas Regal 12 ans" data-en="Chivas Regal 12 years">Chivas Regal 12 ans</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 800,000 FBU bouteille" data-en="30,000 FBU glass / 800,000 FBU bottle">30,000 FBU godet / 800,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Black Label Johnnie Walker" data-en="Johnnie Walker Black Label">Black Label Johnnie Walker</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 750,000 FBU bouteille" data-en="30,000 FBU glass / 750,000 FBU bottle">30,000 FBU godet / 750,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Double Black Johnnie Walker" data-en="Johnnie Walker Double Black">Double Black Johnnie Walker</td>
+					<td class="item-price" data-fr="35,000 FBU godet / 850,000 FBU bouteille" data-en="35,000 FBU glass / 850,000 FBU bottle">35,000 FBU godet / 850,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jack Daniel&#x27;s" data-en="Jack Daniel&#x27;s">Jack Daniel&#x27;s</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 750,000 FBU bouteille" data-en="30,000 FBU glass / 750,000 FBU bottle">30,000 FBU godet / 750,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jack Daniel&#x27;s Honey" data-en="Jack Daniel&#x27;s Honey">Jack Daniel&#x27;s Honey</td>
+					<td class="item-price" data-fr="750,000 FBU bouteille" data-en="750,000 FBU bottle">750,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Red Label Johnnie Walker" data-en="Johnnie Walker Red Label">Red Label Johnnie Walker</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 650,000 FBU bouteille" data-en="30,000 FBU glass / 650,000 FBU bottle">30,000 FBU godet / 650,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="J&amp;B" data-en="J&amp;B">J&amp;B</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 650,000 FBU bouteille" data-en="30,000 FBU glass / 650,000 FBU bottle">30,000 FBU godet / 650,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jameson Irish Whisky" data-en="Jameson Irish Whiskey">Jameson Irish Whisky</td>
+					<td class="item-price" data-fr="30,000 FBU godet / 650,000 FBU bouteille" data-en="30,000 FBU glass / 650,000 FBU bottle">30,000 FBU godet / 650,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gold Label Johnnie Walker 20 cl" data-en="Johnnie Walker Gold Label 20 cl">Gold Label Johnnie Walker 20 cl</td>
+					<td class="item-price" data-fr="500,000 FBU bouteille" data-en="500,000 FBU bottle">500,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="singlemalt"></span>
+						<span data-fr="Single malts" data-en="Single malts">Single malts</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Glenfiddich 18 ans" data-en="Glenfiddich 18 years">Glenfiddich 18 ans</td>
+					<td class="item-price" data-fr="1,800,000 FBU bouteille" data-en="1,800,000 FBU bottle">1,800,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chivas Regal 18 ans" data-en="Chivas Regal 18 years">Chivas Regal 18 ans</td>
+					<td class="item-price" data-fr="1,800,000 FBU bouteille" data-en="1,800,000 FBU bottle">1,800,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Glenfiddich 12 ans" data-en="Glenfiddich 12 years">Glenfiddich 12 ans</td>
+					<td class="item-price" data-fr="45,000 FBU godet / 1,000,000 FBU bouteille" data-en="45,000 FBU glass / 1,000,000 FBU bottle">45,000 FBU godet / 1,000,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="cognac"></span>
+						<span data-fr="Cognacs" data-en="Cognacs">Cognacs</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="price-legend" colspan="2" data-fr="Prix godet / bouteille" data-en="Glass / bottle prices">Prix godet / bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Hennessy X.O" data-en="Hennessy X.O">Hennessy X.O</td>
+					<td class="item-price" data-fr="4,000,000 FBU bouteille" data-en="4,000,000 FBU bottle">4,000,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Hennessy VSOP" data-en="Hennessy VSOP">Hennessy VSOP</td>
+					<td class="item-price" data-fr="70,000 FBU godet / 1,700,000 FBU bouteille" data-en="70,000 FBU glass / 1,700,000 FBU bottle">70,000 FBU godet / 1,700,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Martell VSOP" data-en="Martell VSOP">Martell VSOP</td>
+					<td class="item-price" data-fr="70,000 FBU godet / 1,800,000 FBU bouteille" data-en="70,000 FBU glass / 1,800,000 FBU bottle">70,000 FBU godet / 1,800,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Hennessy VS" data-en="Hennessy VS">Hennessy VS</td>
+					<td class="item-price" data-fr="45,000 FBU godet / 1,000,000 FBU bouteille" data-en="45,000 FBU glass / 1,000,000 FBU bottle">45,000 FBU godet / 1,000,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Rémy Martin" data-en="Rémy Martin">Rémy Martin</td>
+					<td class="item-price" data-fr="45,000 FBU godet / 1,000,000 FBU bouteille" data-en="45,000 FBU glass / 1,000,000 FBU bottle">45,000 FBU godet / 1,000,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Martell VS" data-en="Martell VS">Martell VS</td>
+					<td class="item-price" data-fr="50,000 FBU godet / 1,200,000 FBU bouteille" data-en="50,000 FBU glass / 1,200,000 FBU bottle">50,000 FBU godet / 1,200,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Courvoisier VSOP" data-en="Courvoisier VSOP">Courvoisier VSOP</td>
+					<td class="item-price" data-fr="1,700,000 FBU bouteille" data-en="1,700,000 FBU bottle">1,700,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Courvoisier VS" data-en="Courvoisier VS">Courvoisier VS</td>
+					<td class="item-price" data-fr="40,000 FBU godet / 1,200,000 FBU bouteille" data-en="40,000 FBU glass / 1,200,000 FBU bottle">40,000 FBU godet / 1,200,000 FBU bouteille</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="whitewines"></span>
+						<span data-fr="Vins blancs" data-en="White wines">Vins blancs</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château De Callac Prestige 2018" data-en="Château De Callac Prestige 2018">Château De Callac Prestige 2018</td>
+					<td class="item-price" data-fr="500,000 FBU" data-en="500,000 FBU">500,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Couhins Pessac 2021" data-en="Château Couhins Pessac 2021">Château Couhins Pessac 2021</td>
+					<td class="item-price" data-fr="500,000 FBU" data-en="500,000 FBU">500,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Lespault Martillac 2020 Blanc" data-en="Château Lespault Martillac 2020 Blanc">Château Lespault Martillac 2020 Blanc</td>
+					<td class="item-price" data-fr="500,000 FBU" data-en="500,000 FBU">500,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Les Clefs De Terre Dieu Chardonnay Blanc" data-en="Les Clefs De Terre Dieu Chardonnay Blanc">Les Clefs De Terre Dieu Chardonnay Blanc</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Des Anges Sauvignon Blanc 2021" data-en="Terre Des Anges Sauvignon Blanc 2021">Terre Des Anges Sauvignon Blanc 2021</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Dieu Sauvignon Blanc" data-en="Terre Dieu Sauvignon Blanc">Terre Dieu Sauvignon Blanc</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cabochon Du Sud Chardonnay 2022" data-en="Cabochon Du Sud Chardonnay 2022">Cabochon Du Sud Chardonnay 2022</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Calvet Chardonnay 2022 Blanc" data-en="Calvet Chardonnay 2022 Blanc">Calvet Chardonnay 2022 Blanc</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gatao - 75cl" data-en="Gatao - 75cl">Gatao - 75cl</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Isabelle de France" data-en="Isabelle de France">Isabelle de France</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Obelle sauvignon blanc" data-en="Obelle sauvignon blanc">Obelle sauvignon blanc</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau de lagarde" data-en="Chateau de lagarde">Chateau de lagarde</td>
+					<td class="item-price" data-fr="500,000 FBU" data-en="500,000 FBU">500,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pierre Rivière Chardonnay" data-en="Pierre Rivière Chardonnay">Pierre Rivière Chardonnay</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Verre de vin blanc" data-en="Glass of white wine">Verre de vin blanc</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="germanwines"></span>
+						<span data-fr="Vins allemands" data-en="German wines">Vins allemands</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zilliken Barrique (Spätburgunder)" data-en="Zilliken Barrique (Spätburgunder)">Zilliken Barrique (Spätburgunder)</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zilliken Classic" data-en="Zilliken Classic">Zilliken Classic</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zilliken Dornfelder" data-en="Zilliken Dornfelder">Zilliken Dornfelder</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zilliken Elbling Filius" data-en="Zilliken Elbling Filius">Zilliken Elbling Filius</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zilliken Elbling Trocken" data-en="Zilliken Elbling Trocken">Zilliken Elbling Trocken</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zilliken Riesling Trocken" data-en="Zilliken Riesling Trocken">Zilliken Riesling Trocken</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="redwines"></span>
+						<span data-fr="Vins rouges" data-en="Red wines">Vins rouges</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Gruaud Larose 2006 Saint Julien Grand Cru" data-en="Château Gruaud Larose 2006 Saint Julien Grand Cru">Château Gruaud Larose 2006 Saint Julien Grand Cru</td>
+					<td class="item-price" data-fr="2,000,000 FBU" data-en="2,000,000 FBU">2,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Fiole Du Pape" data-en="Fiole Du Pape">Fiole Du Pape</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau La Tour Carnet rouge 2018" data-en="Chateau La Tour Carnet rouge 2018">Chateau La Tour Carnet rouge 2018</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau Ormes de Pez 2011" data-en="Chateau Ormes de Pez 2011">Chateau Ormes de Pez 2011</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau HAUT PIQUAT Lussac Saint Emillion 2006" data-en="Chateau HAUT PIQUAT Lussac Saint Emillion 2006">Chateau HAUT PIQUAT Lussac Saint Emillion 2006</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau HAUT PIQUAT Lussac Saint Emillion 2008" data-en="Chateau HAUT PIQUAT Lussac Saint Emillion 2008">Chateau HAUT PIQUAT Lussac Saint Emillion 2008</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Fugue De Nenin 2019" data-en="Fugue De Nenin 2019">Fugue De Nenin 2019</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau FRANC les CERISISERS Cotes de francs 2002" data-en="Chateau FRANC les CERISISERS Cotes de francs 2002">Chateau FRANC les CERISISERS Cotes de francs 2002</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau HAUT PIQUAT Lussac Saint Emillion 2010" data-en="Chateau HAUT PIQUAT Lussac Saint Emillion 2010">Chateau HAUT PIQUAT Lussac Saint Emillion 2010</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau HAUT PIQUAT Lussac Saint Emillion 2009" data-en="Chateau HAUT PIQUAT Lussac Saint Emillion 2009">Chateau HAUT PIQUAT Lussac Saint Emillion 2009</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="La FLEUR de chateau HAUT PIQUAT Lussac Saint Emillion 2016" data-en="La FLEUR de chateau HAUT PIQUAT Lussac Saint Emillion 2016">La FLEUR de chateau HAUT PIQUAT Lussac Saint Emillion 2016</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau de CALLAC Prestige 2018" data-en="Chateau de CALLAC Prestige 2018">Chateau de CALLAC Prestige 2018</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Haut Piquat Saint-Emilion Lussac 2019" data-en="Château Haut Piquat Saint-Emilion Lussac 2019">Château Haut Piquat Saint-Emilion Lussac 2019</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Seigneurs De Ségur Lussac Saint-Emillion - 2021" data-en="Seigneurs De Ségur Lussac Saint-Emillion - 2021">Seigneurs De Ségur Lussac Saint-Emillion - 2021</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Bourgogne Pinot Noir 2019" data-en="Bourgogne Pinot Noir 2019">Bourgogne Pinot Noir 2019</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Du Glana 2018" data-en="Château Du Glana 2018">Château Du Glana 2018</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Des Collines 2018 Médoc" data-en="Château Des Collines 2018 Médoc">Château Des Collines 2018 Médoc</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château De Callac Prestige 2018" data-en="Château De Callac Prestige 2018">Château De Callac Prestige 2018</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Franck Phelan Saint-Estèphe 2016" data-en="Château Franck Phelan Saint-Estèphe 2016">Château Franck Phelan Saint-Estèphe 2016</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Château Les Carregardes Médoc" data-en="Château Les Carregardes Médoc">Château Les Carregardes Médoc</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Domaine Bosquet Pinot Noir Crd Igp" data-en="Domaine Bosquet Pinot Noir Crd Igp">Domaine Bosquet Pinot Noir Crd Igp</td>
+					<td class="item-price" data-fr="800,000 FBU" data-en="800,000 FBU">800,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Primitivo Di Manduria" data-en="Primitivo Di Manduria">Primitivo Di Manduria</td>
+					<td class="item-price" data-fr="450,000 FBU" data-en="450,000 FBU">450,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Rochet Mazet Cabernet Sauvignon" data-en="Rochet Mazet Cabernet Sauvignon">Rochet Mazet Cabernet Sauvignon</td>
+					<td class="item-price" data-fr="350,000 FBU" data-en="350,000 FBU">350,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Calvet Cabernet Sauvignon Rouge" data-en="Calvet Cabernet Sauvignon Rouge">Calvet Cabernet Sauvignon Rouge</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Saint Chinian Rochet Mazet" data-en="Saint Chinian Rochet Mazet">Saint Chinian Rochet Mazet</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Côtes Du Rhône" data-en="Côtes Du Rhône">Côtes Du Rhône</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Les Clefs De Terre Dieu Syrah Rouge" data-en="Les Clefs De Terre Dieu Syrah Rouge">Les Clefs De Terre Dieu Syrah Rouge</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Dieu Merlot Syrah Rouge" data-en="Terre Dieu Merlot Syrah Rouge">Terre Dieu Merlot Syrah Rouge</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Des Anges Cabernet Sauvignon Rouge 2022" data-en="Terre Des Anges Cabernet Sauvignon Rouge 2022">Terre Des Anges Cabernet Sauvignon Rouge 2022</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Dieu Merlot Syrah Rouge" data-en="Terre Dieu Merlot Syrah Rouge">Terre Dieu Merlot Syrah Rouge</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Des Anges Merlot 2021" data-en="Terre Des Anges Merlot 2021">Terre Des Anges Merlot 2021</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terre Des Anges Merlot 2023" data-en="Terre Des Anges Merlot 2023">Terre Des Anges Merlot 2023</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="B&amp;G Merlot Reserve Wine" data-en="B&amp;G Merlot Reserve Wine">B&amp;G Merlot Reserve Wine</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Terrois de saint-jacques bordeaux 2019" data-en="Terrois de saint-jacques bordeaux 2019">Terrois de saint-jacques bordeaux 2019</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Larguillet bordeaux 2021" data-en="Larguillet bordeaux 2021">Larguillet bordeaux 2021</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chateau haut mouleyre bordeaux 2020" data-en="Chateau haut mouleyre bordeaux 2020">Chateau haut mouleyre bordeaux 2020</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mas juliette cotes du Roussillon 2017" data-en="Mas juliette cotes du Roussillon 2017">Mas juliette cotes du Roussillon 2017</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Obelle merlot" data-en="Obelle merlot">Obelle merlot</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Obelle cabernet sauvignon" data-en="Obelle cabernet sauvignon">Obelle cabernet sauvignon</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Isabelle de France" data-en="Isabelle de France">Isabelle de France</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gatao 75cl" data-en="Gatao 75cl">Gatao 75cl</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Verre de vin maison rouge" data-en="Glass of house red wine">Verre de vin maison rouge</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="champagne"></span>
+						<span data-fr="Champagnes" data-en="Champagnes">Champagnes</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Champagne Brut Dom Pérignon" data-en="Champagne Brut Dom Pérignon">Champagne Brut Dom Pérignon</td>
+					<td class="item-price" data-fr="3,000,000 FBU" data-en="3,000,000 FBU">3,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Grand Siècle" data-en="Grand Siècle">Grand Siècle</td>
+					<td class="item-price" data-fr="2,600,000 FBU" data-en="2,600,000 FBU">2,600,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Ruinart Blanc" data-en="Ruinart Blanc">Ruinart Blanc</td>
+					<td class="item-price" data-fr="1,500,000 FBU" data-en="1,500,000 FBU">1,500,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Veuve Clicquot" data-en="Veuve Clicquot">Veuve Clicquot</td>
+					<td class="item-price" data-fr="1,200,000 FBU" data-en="1,200,000 FBU">1,200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Taittinger Millésime" data-en="Taittinger Millésime">Taittinger Millésime</td>
+					<td class="item-price" data-fr="1,200,000 FBU" data-en="1,200,000 FBU">1,200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Moët &amp; Chandon Ice" data-en="Moët &amp; Chandon Ice">Moët &amp; Chandon Ice</td>
+					<td class="item-price" data-fr="1,100,000 FBU" data-en="1,100,000 FBU">1,100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Moët &amp; Chandon Nectar" data-en="Moët &amp; Chandon Nectar">Moët &amp; Chandon Nectar</td>
+					<td class="item-price" data-fr="1,100,000 FBU" data-en="1,100,000 FBU">1,100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gimonnet Gonet" data-en="Gimonnet Gonet">Gimonnet Gonet</td>
+					<td class="item-price" data-fr="1,000,000 FBU" data-en="1,000,000 FBU">1,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Moët &amp; Chandon Impérial" data-en="Moët &amp; Chandon Impérial">Moët &amp; Chandon Impérial</td>
+					<td class="item-price" data-fr="1,000,000 FBU" data-en="1,000,000 FBU">1,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Moët &amp; Chandon Rosé" data-en="Moët &amp; Chandon Rosé">Moët &amp; Chandon Rosé</td>
+					<td class="item-price" data-fr="1,000,000 FBU" data-en="1,000,000 FBU">1,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Laurent Perrier" data-en="Laurent Perrier">Laurent Perrier</td>
+					<td class="item-price" data-fr="1,000,000 FBU" data-en="1,000,000 FBU">1,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Perrier Jouet" data-en="Perrier Jouet">Perrier Jouet</td>
+					<td class="item-price" data-fr="1,200,000 FBU" data-en="1,200,000 FBU">1,200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Taittinger Cuvée Prestige" data-en="Taittinger Cuvée Prestige">Taittinger Cuvée Prestige</td>
+					<td class="item-price" data-fr="1,000,000 FBU" data-en="1,000,000 FBU">1,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Taittinger Nocturne" data-en="Taittinger Nocturne">Taittinger Nocturne</td>
+					<td class="item-price" data-fr="1,000,000 FBU" data-en="1,000,000 FBU">1,000,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="sparklingwines"></span>
+						<span data-fr="Vins mousseux avec alcool" data-en="Sparkling wines with alcohol">Vins mousseux avec alcool</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Prosecco" data-en="Prosecco">Prosecco</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Freixenet" data-en="Freixenet">Freixenet</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kraemer Brut" data-en="Kraemer Brut">Kraemer Brut</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kraemer Demi-Sec" data-en="Kraemer Demi-Sec">Kraemer Demi-Sec</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Gatao" data-en="Gatao">Gatao</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Alita Sweet" data-en="Alita Sweet">Alita Sweet</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jeanne de coste blanc de blanc" data-en="Jeanne de coste blanc de blanc">Jeanne de coste blanc de blanc</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Alita Chardonnay" data-en="Alita Chardonnay">Alita Chardonnay</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="freealcohol"></span>
+						<span data-fr="Mousseux sans alcool" data-en="Alcohol-free sparkling">Mousseux sans alcool</span>
+						<span class="prep-time" data-fr="Immédiat" data-en="Immediate">Immédiat</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Alita Livi" data-en="Alita Livi">Alita Livi</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Heaven vin blanc" data-en="Heaven white wine">Heaven vin blanc</td>
+					<td class="item-price" data-fr="200,000 FBU" data-en="200,000 FBU">200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Heaven vin rouge" data-en="Heaven red wine">Heaven vin rouge</td>
+					<td class="item-price" data-fr="200,000 FBU" data-en="200,000 FBU">200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="cocktails"></span>
+						<span data-fr="Cocktails alcoolisés" data-en="Alcoholic cocktails">Cocktails alcoolisés</span>
+						<span class="prep-time" data-fr="8 min" data-en="8 min">8 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sangria carafe (vin rouge, rhum blanc, tequila et triple sec)" data-en="Sangria jug (red wine, white rum, tequila and triple sec)">Sangria carafe (vin rouge, rhum blanc, tequila et triple sec)</td>
+					<td class="item-price" data-fr="200,000 FBU" data-en="200,000 FBU">200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sangria 1/2 carafe (vin rouge, rhum blanc, tequila et triple sec)" data-en="Sangria half jug (red wine, white rum, tequila and triple sec)">Sangria 1/2 carafe (vin rouge, rhum blanc, tequila et triple sec)</td>
+					<td class="item-price" data-fr="110,000 FBU" data-en="110,000 FBU">110,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Long Island (vodka, tequila, gin, rhum blanc, triple sec et Coca-Cola)" data-en="Long Island (vodka, tequila, gin, white rum, triple sec and Coca-Cola)">Long Island (vodka, tequila, gin, rhum blanc, triple sec et Coca-Cola)</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cocktail Eden Garden (Campari, gin, vodka, Cointreau, jus de passion et grenadine)" data-en="Eden Garden cocktail (Campari, gin, vodka, Cointreau, passion juice and grenadine)">Cocktail Eden Garden (Campari, gin, vodka, Cointreau, jus de passion et grenadine)</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sex on the Beach (rhum, vodka, gin, jus de passion et grenadine)" data-en="Sex on the Beach (rum, vodka, gin, passion juice and grenadine)">Sex on the Beach (rhum, vodka, gin, jus de passion et grenadine)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kir (vin blanc et crème de cassis)" data-en="Kir (white wine and crème de cassis)">Kir (vin blanc et crème de cassis)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Zombie (rhum, Cointreau, gin et jus de passion)" data-en="Zombie (rum, Cointreau, gin and passion juice)">Zombie (rhum, Cointreau, gin et jus de passion)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Piña colada (rhum, lait de coco et jus d&#x27;ananas frais)" data-en="Piña colada (rum, coconut milk and fresh pineapple juice)">Piña colada (rhum, lait de coco et jus d&#x27;ananas frais)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="White Russian (vodka, Kahlúa et Bailey&#x27;s)" data-en="White Russian (vodka, Kahlúa and Bailey&#x27;s)">White Russian (vodka, Kahlúa et Bailey&#x27;s)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Black Russian (vodka, Kahlúa et crème de cassis)" data-en="Black Russian (vodka, Kahlúa and crème de cassis)">Black Russian (vodka, Kahlúa et crème de cassis)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mojito (rhum blanc, eau pétillante, menthe, citron et sirop de sucre)" data-en="Mojito (white rum, sparkling water, mint, lemon and sugar syrup)">Mojito (rhum blanc, eau pétillante, menthe, citron et sirop de sucre)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Margarita (tequila, Cointreau et jus de citron)" data-en="Margarita (tequila, Cointreau and lemon juice)">Margarita (tequila, Cointreau et jus de citron)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cosmopolitan (vodka, Cointreau, jus de citron et grenadine)" data-en="Cosmopolitan (vodka, Cointreau, lemon juice and grenadine)">Cosmopolitan (vodka, Cointreau, jus de citron et grenadine)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jägerbomb (Jägermeister et Red Bull)" data-en="Jägerbomb (Jägermeister and Red Bull)">Jägerbomb (Jägermeister et Red Bull)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Panaché (bière, Sprite et grenadine)" data-en="Shandy (beer, Sprite and grenadine)">Panaché (bière, Sprite et grenadine)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tequila Sunrise (tequila, jus de passion, citron et grenadine)" data-en="Tequila Sunrise (tequila, passion juice, lemon and grenadine)">Tequila Sunrise (tequila, jus de passion, citron et grenadine)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="B52 (Kahlúa, Bailey&#x27;s et Cointreau)" data-en="B52 (Kahlúa, Bailey&#x27;s and Cointreau)">B52 (Kahlúa, Bailey&#x27;s et Cointreau)</td>
+					<td class="item-price" data-fr="65,000 FBU" data-en="65,000 FBU">65,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cuba Libre (rhum blanc, jus de citron et Coca-Cola)" data-en="Cuba Libre (white rum, lemon juice and Coca-Cola)">Cuba Libre (rhum blanc, jus de citron et Coca-Cola)</td>
+					<td class="item-price" data-fr="55,000 FBU" data-en="55,000 FBU">55,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Lemon Drop (Cointreau, vodka et jus de citron)" data-en="Lemon Drop (Cointreau, vodka and lemon juice)">Lemon Drop (Cointreau, vodka et jus de citron)</td>
+					<td class="item-price" data-fr="55,000 FBU" data-en="55,000 FBU">55,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kamikaze (vodka, Cointreau et jus de citron)" data-en="Kamikaze (vodka, Cointreau and lemon juice)">Kamikaze (vodka, Cointreau et jus de citron)</td>
+					<td class="item-price" data-fr="55,000 FBU" data-en="55,000 FBU">55,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Margarita frozen à la fraise (tequila, Cointreau, fraise et citron)" data-en="Frozen strawberry margarita (tequila, Cointreau, strawberry and lemon)">Margarita frozen à la fraise (tequila, Cointreau, fraise et citron)</td>
+					<td class="item-price" data-fr="55,000 FBU" data-en="55,000 FBU">55,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Negroni (Campari et Martini)" data-en="Negroni (Campari and Martini)">Negroni (Campari et Martini)</td>
+					<td class="item-price" data-fr="55,000 FBU" data-en="55,000 FBU">55,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="mocktails"></span>
+						<span data-fr="Cocktails sans alcool" data-en="Alcohol-free cocktails">Cocktails sans alcool</span>
+						<span class="prep-time" data-fr="8 min" data-en="8 min">8 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Piña colada (lait de coco, jus d&#x27;ananas frais et glaçons)" data-en="Piña colada (coconut milk, fresh pineapple juice and ice)">Piña colada (lait de coco, jus d&#x27;ananas frais et glaçons)</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sweet Red (jus de passion, grenadine et glaçons)" data-en="Sweet Red (passion juice, grenadine and ice cubes)">Sweet Red (jus de passion, grenadine et glaçons)</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Virgin Mojito (eau pétillante, Sprite, menthe et jus de citron)" data-en="Virgin Mojito (sparkling water, Sprite, mint and lemon juice)">Virgin Mojito (eau pétillante, Sprite, menthe et jus de citron)</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kasuku (jus de passion et grenadine)" data-en="Kasuku (passion juice and grenadine)">Kasuku (jus de passion et grenadine)</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				</table>
 			</div>
 		</div>
 	</div>
-	<script>
-		(function () {
-			const table = document.querySelector(".food-menu .menu-body table");
-			if (!table) return;
 
-			const rows = Array.from(table.querySelectorAll("tr"));
-			const hasDigit = (value) => /\d/.test(value);
-			const normalize = (value) => value.replace(/\s+/g, " ").trim();
-			const hasImage = (html) => /<img\b/i.test(html || "");
-			const cleanTitle = (value) =>
-				normalize(value)
-					.replace(/\s*\/?\s*(godet|bouteille)\s*(\/\s*(godet|bouteille)\s*)*/gi, "")
-					.replace(/\s*\/\s*$/, "")
-					.trim();
-			const formatPrice = (prices) => {
-				if (!prices.length) return "";
-				const joined = prices.join(" / ");
-				return /fbu$/i.test(joined) ? joined : `${joined} FBU`;
-			};
-
-			rows.forEach((row) => {
-				const cells = Array.from(row.querySelectorAll("td"));
-				if (!cells.length) return;
-
-				const cellData = cells.map((td) => ({
-					text: normalize(td.textContent || ""),
-					html: td.innerHTML.trim(),
-				}));
-
-				const nonEmpty = cellData
-					.map((cell, index) => ({ ...cell, index }))
-					.filter((cell) => cell.text.length > 0 && !hasImage(cell.html));
-
-				if (!nonEmpty.length) {
-					row.remove();
-					return;
-				}
-
-				const firstCell = nonEmpty[0];
-				const priceValues = nonEmpty
-					.slice(1)
-					.map((cell) => cell.text)
-					.filter((text) => hasDigit(text));
-
-				const titleLike =
-					nonEmpty.length === 1 ||
-					(!priceValues.length &&
-						/non[s]?\b|vins?|champagnes?|cocktails?|tequila|vodka|gin|whisky|cognac|rhum|liqueurs?|bi[eè]res?|sans alcool/i.test(
-							firstCell.text
-						));
-
-				row.innerHTML = "";
-
-				if (titleLike) {
-					const td = document.createElement("td");
-					td.className = "section-title";
-					td.colSpan = 2;
-					const anchor = cells[0].querySelector(".menu-anchor");
-					if (anchor) {
-						td.appendChild(anchor.cloneNode(true));
-					}
-					td.appendChild(document.createTextNode(cleanTitle(firstCell.text)));
-					row.appendChild(td);
-					return;
-				}
-
-				// Drop helper rows like "Godet / Bouteille" that are not menu items.
-				if (
-					!priceValues.length &&
-					/(godet|bouteille)/i.test(firstCell.text)
-				) {
-					row.remove();
-					return;
-				}
-
-				const nameTd = document.createElement("td");
-				nameTd.className = "item-name";
-				nameTd.innerHTML = firstCell.html;
-
-				const priceTd = document.createElement("td");
-				priceTd.className = "item-price";
-				priceTd.textContent = formatPrice(priceValues);
-
-				if (!priceTd.textContent) {
-					row.remove();
-					return;
-				}
-
-				row.appendChild(nameTd);
-				row.appendChild(priceTd);
-			});
-		})();
-	</script>
+	<script src="js/lang.js"></script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<meta name="description" content="Eden Garden Resort - Food Menu">
-	<title>FOOD MENU - Eden Garden Resort</title>
+	<meta name="description" content="Menu cuisine Eden Garden Resort 2027" data-fr="Menu cuisine Eden Garden Resort 2027" data-en="Eden Garden Resort food menu 2027">
+	<title data-fr="Menu cuisine 2027 - Eden Garden Resort" data-en="Food menu 2027 - Eden Garden Resort">Menu cuisine 2027 - Eden Garden Resort</title>
 	<link rel="stylesheet" type="text/css" href="css/style.css">
 	<style>
 		.back-link {
@@ -15,11 +15,8 @@
 			border-radius: 25px;
 			margin: 20px;
 			text-decoration: none;
-			transition: background-color 0.3s ease;
 		}
-		.back-link:hover {
-			background-color: #035d6b;
-		}
+		.back-link:hover { background-color: #035d6b; }
 		.food-menu-title {
 			display: grid;
 			grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -38,30 +35,27 @@
 			font-size: clamp(12px, 1.7vw, 14px);
 			line-height: 1.3;
 		}
-		.menu-anchor {
-			display: block;
-			scroll-margin-top: 12px;
-		}
-		.food-menu .menu-body table {
+		.menu-anchor { display: block; scroll-margin-top: 12px; }
+		html { scroll-behavior: smooth; }
+		.food-menu .menu-body table,
+		.breakfast-menu-body table {
 			width: 100%;
 			border-collapse: collapse;
 		}
-		.food-menu .menu-body td {
+		.food-menu .menu-body td,
+		.breakfast-menu-body td {
 			padding: 12px 10px;
 			vertical-align: middle;
 		}
-		.food-menu .menu-body td.item-name {
-			width: 68%;
-			font-weight: 500;
-		}
-		.food-menu .menu-body td.item-price {
+		td.item-name { width: 68%; font-weight: 500; }
+		td.item-price {
 			width: 32%;
 			text-align: right;
 			font-weight: 700;
 			color: #027789;
 			white-space: nowrap;
 		}
-		.food-menu .menu-body td.section-title {
+		td.section-title {
 			background: #f4f7f8;
 			color: #027789;
 			font-weight: 700;
@@ -69,2191 +63,1140 @@
 			text-align: center;
 			letter-spacing: 0.3px;
 		}
-		html {
-			scroll-behavior: smooth;
+		.breakfast-menu-body {
+			padding: 20px;
+			max-width: 1200px;
+			margin: 0 auto;
 		}
 		@media (max-width: 768px) {
 			.food-menu .menu-body td,
-			.food-menu .menu-body th {
-				display: table-cell !important;
-				width: auto !important;
-			}
-			.food-menu .menu-body td {
-				padding: 10px 8px;
-				font-size: 14px;
-			}
-			.food-menu .menu-body td.item-price {
-				font-size: 13px;
-			}
+			.breakfast-menu-body td { padding: 10px 8px; font-size: 14px; }
+			td.item-price { font-size: 13px; white-space: normal; }
 		}
+
 	</style>
 </head>
 <body>
-	<a href="index.html" class="back-link">← Retour / Back</a>
+	<a href="index.html" class="back-link" data-fr="← Retour" data-en="← Back">← Retour</a>
 	<div>
 		<div class="food-menu-title">
-			<a href="#hotstarters">
-				<div>
-					<h3>NOS ENTRÉES CHAUDES / HOT STARTERS</h3>
-				</div>
-			</a>
-			<a href="#coldstarters">
-				<div>
-					<h3>NOS ENTRÉES FROIDES / COLD STARTERS</h3>
-				</div>
-			</a>
-			<a href="#localdelicacy">
-				<div>
-					<h3>NOS PLATS AFRICAINS SIMPLES / AFRICAN LOCAL DELICACY</h3>
-				</div>
-			</a>
-			<a href="#tapas">
-				<div>
-					<h3>NOS AMUSES BOUCHES / TAPAS</h3>
-				</div>
-			</a>
-			<a href="#pastas">
-				<div>
-					<h3>NOS PÂTES / PASTAS | PIZZERIA</h3>
-				</div>
-			</a>
-			<a href="#sandwich">
-				<div>
-					<h3>NOS SANDWICHS | BURGERS | OMELETTES</h3>
-				</div>
-			</a>
-			<a href="#pork">
-				<div>
-					<h3>NOS PORCS / PORKS | FRUITS DE MER / SEA FOODS</h3>
-				</div>
-			</a>
-			<a href="#fish">
-				<div>
-					<h3>NOS POISSONS / FISH | POULET / CHICKEN</h3>
-				</div>
-			</a>
-			<a href="#beef">
-				<div>
-					<h3>NOS CHÈVRES / GOAT | BŒUF / BEEF</h3>
-				</div>
-			</a>
-			<a href="#rabbit">
-				<div>
-					<h3>NOS LAPINS / RABBIT</h3>
-				</div>
-			</a>
-			<a href="#speciality">
-				<div>
-					<h3>SPÉCIALITÉ EDEN GARDEN | EDEN GARDEN SPECIALITY</h3>
-				</div>
-			</a>
-			<a href="#dessert">
-				<div>
-					<h3>NOS DESSERTS | PORTIONS</h3>
-				</div>
-			</a>
 			<a href="#coffee">
 				<div>
-					<h3>NOS CAFÉS / COFFEE | THÉ / TEA</h3>
+					<h3 data-fr="Nos cafés" data-en="Our coffees">Nos cafés</h3>
+				</div>
+			</a>
+			<a href="#tea">
+				<div>
+					<h3 data-fr="Nos thés" data-en="Our teas">Nos thés</h3>
 				</div>
 			</a>
 			<a href="#juice">
 				<div>
-					<h3>JUS FRAIS / FRESH JUICES|MILKSHAKES|SMOTHIES</h3>
+					<h3 data-fr="Jus frais, milkshakes et smoothies" data-en="Fresh juices, milkshakes and smoothies">Jus frais, milkshakes et smoothies</h3>
+				</div>
+			</a>
+			<a href="#tapas">
+				<div>
+					<h3 data-fr="Nos amuse-bouches" data-en="Our appetizers">Nos amuse-bouches</h3>
+				</div>
+			</a>
+			<a href="#hotstarters">
+				<div>
+					<h3 data-fr="Entrées chaudes" data-en="Hot starters">Entrées chaudes</h3>
+				</div>
+			</a>
+			<a href="#coldstarters">
+				<div>
+					<h3 data-fr="Entrées froides" data-en="Cold starters">Entrées froides</h3>
+				</div>
+			</a>
+			<a href="#chicken">
+				<div>
+					<h3 data-fr="Poulet" data-en="Chicken">Poulet</h3>
+				</div>
+			</a>
+			<a href="#pork">
+				<div>
+					<h3 data-fr="Porc" data-en="Pork">Porc</h3>
+				</div>
+			</a>
+			<a href="#rabbit">
+				<div>
+					<h3 data-fr="Lapin" data-en="Rabbit">Lapin</h3>
+				</div>
+			</a>
+			<a href="#beef">
+				<div>
+					<h3 data-fr="Bœuf" data-en="Beef">Bœuf</h3>
+				</div>
+			</a>
+			<a href="#goat">
+				<div>
+					<h3 data-fr="Chèvre" data-en="Goat">Chèvre</h3>
+				</div>
+			</a>
+			<a href="#fish">
+				<div>
+					<h3 data-fr="Nos poissons" data-en="Our fish">Nos poissons</h3>
+				</div>
+			</a>
+			<a href="#seafood">
+				<div>
+					<h3 data-fr="Fruits de mer" data-en="Seafood">Fruits de mer</h3>
+				</div>
+			</a>
+			<a href="#pastas">
+				<div>
+					<h3 data-fr="Nos pâtes" data-en="Our pastas">Nos pâtes</h3>
+				</div>
+			</a>
+			<a href="#pizza">
+				<div>
+					<h3 data-fr="Nos pizzas" data-en="Our pizzas">Nos pizzas</h3>
+				</div>
+			</a>
+			<a href="#sandwich">
+				<div>
+					<h3 data-fr="Sandwichs, burgers et snacks" data-en="Sandwiches, burgers and snacks">Sandwichs, burgers et snacks</h3>
+				</div>
+			</a>
+			<a href="#speciality">
+				<div>
+					<h3 data-fr="Spécialités Eden Garden" data-en="Eden Garden specialities">Spécialités Eden Garden</h3>
+				</div>
+			</a>
+			<a href="#sides">
+				<div>
+					<h3 data-fr="Accompagnements en portion" data-en="Side portions">Accompagnements en portion</h3>
+				</div>
+			</a>
+			<a href="#vegetables">
+				<div>
+					<h3 data-fr="Légumes par portion" data-en="Vegetable portions">Légumes par portion</h3>
+				</div>
+			</a>
+			<a href="#sauces">
+				<div>
+					<h3 data-fr="Sauces en portion" data-en="Sauce portions">Sauces en portion</h3>
+				</div>
+			</a>
+			<a href="#dessert">
+				<div>
+					<h3 data-fr="Nos desserts" data-en="Our desserts">Nos desserts</h3>
+				</div>
+			</a>
+			<a href="#bakery">
+				<div>
+					<h3 data-fr="Pâtisserie et boulangerie" data-en="Pastry and bakery">Pâtisserie et boulangerie</h3>
 				</div>
 			</a>
 		</div>
 		<div class="food-menu">
 			<div class="menu-body">
-				<div>
-					<table>
-    <tr>
-        <td>Boissons Chaudes</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Cafés</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Espresso Macchiato/Macchiato Espresso</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Moccha/Moccha Coffee</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Au Lait/Coffee With Milk</td>
-        <td> 18,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Africain/African Coffee</td>
-        <td> 18,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Espresson Double/Double Espresso</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Latte/Latte Coffee</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Frappe/Iced Coffee</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Cappuccino/Cappuccino</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Frappuccino/Frappuccino</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Macchiato/Macchiato Coffee</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Café Noir/Black Coffee</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Espresso Simple/Simple Espresso</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Thés</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Africain/African Tea</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Dawa/Dawa Tea</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tisane/Tisane</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Lait Frais/Fresh Milk</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chocolat Chaud/Hot Chocolate</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Indien/Indian Tea</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Vert/Green Tea</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Au Lait/Tea With Milk</td>
-        <td> 18,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Russe/Russian Tea</td>
-        <td> 18,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thé Noir/Black Tea…</td>
-        <td> 10,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Boissons Fresh Froides/Ours Colds Drinks</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus De Mangue/Mango Juice</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus Maison/Eden Garden Juice</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus Cocktail/Cocktail Juice</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus De Pomme/Apple Juice</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Milk Shake/Milk Shake</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Smoothie/Smoothie</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus De Passion Grenadine/Grenadine Passion Juice</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus D’orange/Orange Juice</td>
-        <td> 22,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus De Passion/Passion Juice</td>
-        <td> 22,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus D’ananas/Pineapple Juice</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus De Pasteque/Watermelon Juice</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Jus De Citron/Lemon Juice</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Amuses Bouches/Our Appetizers</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Assiette De Fromage/Cheese Plate</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Ailes De Poulet/Chicken Wings</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Samoussa De Boeuf Ou Legumes/Beef Or Veggie  Samossa</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gateau de poisson/fish cake</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Assiette De Ndagala/Ndagala Plate</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Batonnet De Poisson/Fish Stick</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Rouleau De Pritemp Au Poulet Ou Legume/Spring Roll With Chicken Or Veg</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Assiette Eden Garden/Eden Garden Plate</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Entrées Chaudes/ Hot Starters </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Soupe De Poulet Au Lait De Cacao/ Thai Chicken Soup With Cocoa Milk</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Soupe De Bœuf / Thai Beef Soup</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Soupe De Porc  /  Thai Pork Soup (Choix Du Curry : Rouge, Jaune Ou Vert  Pour Les Thai Svp)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soupe De Poisson/Fish Soup</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soupe De Courge/Squash Soup</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soupe De Légume/Vegetables Soup</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soupe De Carottes/Carrot Soup</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soupe De Carottes Et Gingembre/Carrot Soup And Ginger</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Soupe De Tomate/Tomato Soup</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gateau au poisson/fish cake</td>
-        <td> 40,000.00 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Entrées Froides/Colds Starters </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade Du Chef/Chef’s Salad</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade César Au Poulet/Chicken Cesar Salad</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade Grecque/Greek Salad</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade Mixte/Mixed Salad</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade César /Cesar Salad</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Avocat Vinaigrette/Avocado Vinaigrette</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Viandes Blanches/Our White Meats </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Poulet</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Poulet Sénégalais Entier/Whole Senegalese Chicken</td>
-        <td> 200,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Poulet Grille Entier/Whole Grilled Chicken</td>
-        <td> 170,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/2 Poulet Sénégalais/1/2 Senegalese Chicken</td>
-        <td> 120,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Cordon Bleu Au Poulet/Chicken Cordon Bleu</td>
-        <td> 120,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Escalope De Poulet/Chicken Cutlet</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/2 Poulet Grille/1/2grilled Chicken</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Poulet Kfc/Kfc Chicken</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Emince De Poulet Aux Legumes/Veggie Sliced Chicken</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Poulet Au Curry/Chicken Curry</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Blanc De Poulet Barbecue/Barbecue Chicken Breast</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Riz Saute Au Poulet /Fried Rice With Chicken</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/4 Poulet Grille/1/4 Grilled Chicken</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Brochette De Poulet/Chicken Skewer</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Porcs/Porks </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Côte De Porc Caramélisée/Caramelized Pork Chop</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Porc/Porc Filet</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Côtelette De Porc Sauce Au Choix/Pork Chop With Sauce Or Your Choice</td>
-        <td> 85,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Côte De Porc A L’ananas/Pork Chop With Pineapple</td>
-        <td> 85,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Côtelette De Porc Grillé/Grilled Pork Chop</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Riz Saute Au Porc / Thai Fried Pork Rice</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Lapins/Rabbit </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Lapin Entier Grille/Whole Grilled Rabbit</td>
-        <td> 130,000.00 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/2 Lapin Grille/1/2 Grilled Rabbit</td>
-        <td> 70,000.00 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/4 Lapin Grille/1/4 Grilled Rabbit</td>
-        <td> 45,000.00 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Viandes Rouges/Our Red Meats</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Boeuf/Beef </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Boeuf Grille/Grilled Beef Filet</td>
-        <td> 75,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Steak T-Bone/T-Bone Steak</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Boeuf Sauce Au Choix/Grilled Beef Filet With Choice of Sauce</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Riz Sauté Aux Legumes et Boeuf/Fried Rice with Beef and Vegetables</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Riz Sauté Au Boeuf/ Thai Beef Fried Rice</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Medaillon De Boeuf/Beef Medallion</td>
-        <td> 75,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Emince De Boeuf/Sliced Beef</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Brochette De Boeuf/Beef Skewer</td>
-        <td> 75,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>filet de boeuf sizzling/sizzling beef filet</td>
-        <td> 100,000.00 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chèvre/Goat </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Patte De Chèvre (Paire)/Goat Leg (Paire)</td>
-        <td> 170,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Michopo Spécial/Special Michopo</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Patte De Chèvre (Pièce)/Goat Leg  (Piece)</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Ragout De Chèvre/Goat Stew</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Brochette De Chèvre/Goat Skewer</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Poissons/Our Fish </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Capitaine Grillé/Grilled Capitain Fillet</td>
-        <td> 85,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kuhe Entier Grand/Whole Kuhe Large</td>
-        <td> 450,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kuhe Entier Moyen/Whole Kuhe Medium</td>
-        <td> 350,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Kuhe Entier Petit/Whole Kuhe Small</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Mukeke Désossé/Boneless Mukeke</td>
-        <td> 110,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Sangala Gratiné/Sangala Fillet Gratin</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Sangala En  Papillote/Sangala Fillet In Papillote</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Poisson Nature Avec Pommes De Terre Ou Bananes Vertes</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Mukeke Entier/Whole Mukeke</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Capitaine Sauce Au Choix/Capitain Fillet With Choice Of Sauce</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Sangala Sauce Au Choix/Sangala Fillet With Choice Of Sauce</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Brochette De Poisson/Fish Skewer</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet Inonzi/Inonzi Fillet</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Filet De Capitaine Au Gingembre Et Lait De Cacao/Capitaine Ginger Fillet With Cacao Milk</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Filet De Sangala Grillé/Grilled Sangala Fillet</td>
-        <td> 85,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Emince De Sangala/Sangala Sliced</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>filet de poisson sizzling/sizzling fish filet</td>
-        <td> 100,000.00 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Fruits De Mer/Sea Foods</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Steak De Saumon/Salmon Steak</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Langouste Grillé Au Beurre Percile/Grilled Lobster With Parsley Butter</td>
-        <td> 180,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Crevette A L’ail Et Jus De Citron/Shrimp With Garlic And Lemon Juice</td>
-        <td> 150,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Calamar Au Beurre Et Jus De Citron/Squid With Butter And Lemon Juice</td>
-        <td> 150,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade De Saumon Fumé/Smoked Salmon Salad</td>
-        <td> 120,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Pates/ Our Pastas</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Nouilles sautés Aux Crevettes/S Tir-Fried Shrimp Noodles</td>
-        <td> 150,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Spaghetti Au Saumon Fumeé/Spaghetti With Smoked Salmon</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Thai Nouilles Sautés /Stir-Fried Noodles</td>
-        <td> 90,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Spaghetti Au Poulet  Sauce Au Choix/Spaghetti With Chicken Choice Of Sauce</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Lasagne De Bœuf Ou Aux Legumes/Beef Or Vegetables Lasagne</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Spaghetti Carbonara/Spaghetti Carbonara</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Spaghetti Bolognaise/Spaghetti Bolognese</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Spaghetti Aux Légumes/Spaghetti With Vegetables</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Pizzas/Our Pizzas</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Eden Garden(Sauce Tomate, Poulet, Champignon, Saucisson, Olive Noir, Jambon, Oignon, Viande Hachée Et Fromage)</td>
-        <td> 100,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Tikka Au Poulet/Chicken Tikka Pizza(Sauce Tikka, Poulet, Champignon, Jambon, Oignon, Poivron, Saucisson Et Fromage Mozzarella)</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Kila Kitu(Proposition Du Chef)</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza 4 Saisons/ Four Saisons Pizza(Sauce Tomate, champignon, saicisson, jambon et poulet)</td>
-        <td> 80,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Mafioso(Sauce Tomate, Jambon, Champignon, Oignon Et Fromage) </td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Au Poulet  Et Champignon(Sauce Tomate, Poulet, Champignon, Oignon Et Poivron, Et Fromage)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Au Thon/Tuna Pizza(Sauce Tomate, Thon, Oignon Et Fromage)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Fiesta Mexicaine(Sauce Tomate, Oignon, Poivron, Viande Hachée Et Fromage)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Steak De Boeuf Et Champignon(Sauce Tomate, Champignon, Oignon, Poivron Et Steak)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Tropicana Chicken(Sweet Chili Sauce, Ananas, Poivron, Poulet Et Fromage)</td>
-        <td> 70,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Hawaïen/Hawaien Pizza(Sauce Tomate, Ananas Et Jambon)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Végétarienne/Vegetables Pizza(Sauce Tomate, Oignons, Champignon, Courgette, Sweet Corn, Poivron, Olive Noir Et Tomate)</td>
-        <td> 60,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pizza Marguerite/Margherita Pizza(Sauce Tomate, Basilic Et Fromage Mozzarella)</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Specialites Eden Garden/Eden Garden Speciality</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Planche Mixte De Viandes/Mixt Meats Plate(1/2 Poulet, 1/2 Kg Porc, 1/2 Lapin, 1/2 Patte De chèvre)</td>
-        <td> 400,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Planche Viande Rouge 4pax/Red Meat Plate(1 Kg Steak De Bœuf, 1 Patte De Chèvre)</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Planche Viande Blanche/White Meat Plate(1/2 Poulet, 1/2 Kg Porc, 1/2 Lapin)</td>
-        <td> 250,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/2 Planche Viande Rouge/1/2 Red Meat Plate(1/2 Kg Steak De Bœuf ,1/2 Patte De Chèvre)</td>
-        <td> 150,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>1/2 Planche Viande Blanche/1/2 White Meat Plate(1/4 Poulet, 1/4 Kg Porc Et 1/4 Lapin)</td>
-        <td> 150,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Accompagnements En Portion</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pomme Chemise/Jacket Potatoes</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pommes Ou Bananes Sautées Aux Oignons</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Bananes Plantains/Plantains</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Riz Aux Légumes/Vegetables Rice</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pommes Ou Bananes Frite/Potatoes Or Bananas Fries</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pommes Ou Bananes Nature</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Riz Blancs/White Rice</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Foufou (Mais, Manioc, Blé, Sorgho)</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chapati</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Legumes Par Portion</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Epinards/Spinach</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Petit Pois Avec Carottes Et Oignons</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Légumes Mixtes/Mixt Vegetables</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Haricot Frais/Fresh Beans</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Lenga Lenga</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Sauces En Portion</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sauce Champignon Crème/Mushroom Creme Sauce</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sauce Bolognaise/Bolognaise Sauce</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sauce Champignon Nature/Mushroom Plane Sauce</td>
-        <td> 18,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Sauce Provencale</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Nos Desserts</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tarte Aux Fruits 8 Personnes</td>
-        <td> 270,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Crêpe A La Comédie Francaise</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chocolat Fondant/Fondant Chocolate</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Chocolat Brownie/Chocolate Brownie</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Dame Blanche/Dame Blanche</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tiramisu/Tiramisu</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Mini Tarte Aux Fruits Ou Au Citron</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Crêpe Flambee</td>
-        <td> 50,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Carre De Gâteau A La Vanille/Square Of Vanilla Cake</td>
-        <td> 35,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Mousse Au Chocolat/Chocolate Mousse</td>
-        <td> 30,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tranche Des Fruits/Fruits Slices Plate</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Salade De Fruits De Saison/Saisonna Fruit Salad</td>
-        <td> 25,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Crêpe Nature</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pomme Fruit Frais/Apple Fresh Fruit</td>
-        <td> 15,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Commandes Pâtisserie Et Boulangerie Eden Garden 24h Avant La Livraison</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Gâteau 8 Personnes</td>
-        <td> 300,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tarte Aux Fruits Ou Au Citron 8 Personnes</td>
-        <td> 270,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Mini Tartes Aux Fruits</td>
-        <td> 40,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pain Carré Eden Garden</td>
-        <td> 20,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Croissant Eden Garden</td>
-        <td> 12,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pain Chocolat Eden Garden</td>
-        <td> 8,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pain Baguette Eden Garden</td>
-        <td> 5,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pain Hamburger Eden Garden</td>
-        <td> 5,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pain Rond Gris Eden Garden</td>
-        <td> 3,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Pain Rond Blanc Eden Garden</td>
-        <td> 2,000 </td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-</table>
-				</div>
+				<table>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="coffee"></span>
+						<span data-fr="Nos cafés" data-en="Our coffees">Nos cafés</span>
+						<span class="prep-time" data-fr="5 min" data-en="5 min">5 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café irlandais" data-en="Irish coffee">Café irlandais</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Espresso Macchiato" data-en="Macchiato Espresso">Espresso Macchiato</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Mocha" data-en="Mocha Coffee">Café Mocha</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mocha frappé" data-en="Mocha frappe">Mocha frappé</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Africain" data-en="African Coffee">Café Africain</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Latte glacé" data-en="Iced latte">Latte glacé</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Latte" data-en="Latte Coffee">Café Latte</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Glace" data-en="Iced Coffee">Café Glace</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cappuccino" data-en="Cappuccino">Cappuccino</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Au Lait" data-en="Coffee With Milk">Café Au Lait</td>
+					<td class="item-price" data-fr="18,000 FBU" data-en="18,000 FBU">18,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Espresson Double" data-en="Double Espresso">Espresson Double</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Frappuccino" data-en="Frappuccino">Frappuccino</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Macchiato" data-en="Macchiato Coffee">Café Macchiato</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Café Noir" data-en="Black Coffee">Café Noir</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Frappuccino vanille" data-en="Vanilla frappuccino">Frappuccino vanille</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Frappuccino caramel" data-en="Caramel frappuccino">Frappuccino caramel</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Espresso Simple" data-en="Simple Espresso">Espresso Simple</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="tea"></span>
+						<span data-fr="Nos thés" data-en="Our teas">Nos thés</span>
+						<span class="prep-time" data-fr="5 min" data-en="5 min">5 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Africain" data-en="African Tea">Thé Africain</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Dawa" data-en="Dawa Tea">Thé Dawa</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tisane" data-en="Tisane">Tisane</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Lait Frais" data-en="Fresh Milk">Lait Frais</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chocolat Chaud" data-en="Hot Chocolate">Chocolat Chaud</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Indien" data-en="Indian Tea">Thé Indien</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé au citron" data-en="Lemon tea">Thé au citron</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Vert" data-en="Green Tea">Thé Vert</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Au Lait" data-en="Tea With Milk">Thé Au Lait</td>
+					<td class="item-price" data-fr="18,000 FBU" data-en="18,000 FBU">18,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Russe" data-en="Russian Tea">Thé Russe</td>
+					<td class="item-price" data-fr="18,000 FBU" data-en="18,000 FBU">18,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Eden Garden" data-en="Eden Garden Tea">Thé Eden Garden</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé vert à la menthe" data-en="Mint green tea">Thé vert à la menthe</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thé Noir" data-en="Black Tea…">Thé Noir</td>
+					<td class="item-price" data-fr="10,000 FBU" data-en="10,000 FBU">10,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="juice"></span>
+						<span data-fr="Jus frais, milkshakes et smoothies" data-en="Fresh juices, milkshakes and smoothies">Jus frais, milkshakes et smoothies</span>
+						<span class="prep-time" data-fr="10 min" data-en="10 min">10 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus De Mangue" data-en="Mango Juice">Jus De Mangue</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus Maison" data-en="Eden Garden Juice">Jus Maison</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus Cocktail" data-en="Cocktail Juice">Jus Cocktail</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus De Pomme" data-en="Apple Juice">Jus De Pomme</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Milkshake café" data-en="Coffee milkshake">Milkshake café</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Milkshake banane" data-en="Banana milkshake">Milkshake banane</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Milk Shake" data-en="Milk Shake">Milk Shake</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Smoothie" data-en="Smoothie">Smoothie</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Passion grenadine" data-en="Passion grenadine">Passion grenadine</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus D’orange" data-en="Orange Juice">Jus D’orange</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus De Passion" data-en="Passion Juice">Jus De Passion</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus D’ananas" data-en="Pineapple Juice">Jus D’ananas</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus De Pasteque" data-en="Watermelon Juice">Jus De Pasteque</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Jus De Citron" data-en="Lemon Juice">Jus De Citron</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="tapas"></span>
+						<span data-fr="Nos amuse-bouches" data-en="Our appetizers">Nos amuse-bouches</span>
+						<span class="prep-time" data-fr="25 min" data-en="25 min">25 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Assiette Eden Garden" data-en="Eden Garden Plate">Assiette Eden Garden</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Rouleau De Pritemp Au Poulet Ou Legume" data-en="Spring Roll With Chicken Or Veg">Rouleau De Pritemp Au Poulet Ou Legume</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Batonnet De Poisson" data-en="Fish Stick">Batonnet De Poisson</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Assiette De Fromage" data-en="Cheese Plate">Assiette De Fromage</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Ailes De Poulet" data-en="Chicken Wings">Ailes De Poulet</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Samoussa De Boeuf Ou Legumes" data-en="Beef Or Veggie Samossa">Samoussa De Boeuf Ou Legumes</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Assiette De Ndagala" data-en="Ndagala Plate">Assiette De Ndagala</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Assiette mixte (samoussa, ailes de poulet, bâtonnet de poisson)" data-en="Mixed platter (samosa, chicken wings, fish stick)">Assiette mixte (samoussa, ailes de poulet, bâtonnet de poisson)</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="hotstarters"></span>
+						<span data-fr="Entrées chaudes" data-en="Hot starters">Entrées chaudes</span>
+						<span class="prep-time" data-fr="20 min" data-en="20 min">20 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe thaï de poulet au lait de cacao" data-en="Thai chicken soup with cocoa milk">Soupe thaï de poulet au lait de cacao</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe thaï de bœuf" data-en="Thai beef soup">Soupe thaï de bœuf</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe thaï de porc (curry rouge, jaune ou vert)" data-en="Thai pork soup (red, yellow or green curry)">Soupe thaï de porc (curry rouge, jaune ou vert)</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe De Poisson" data-en="Fish Soup">Soupe De Poisson</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe de poulet" data-en="Chicken soup">Soupe de poulet</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe De Courge" data-en="Squash Soup">Soupe De Courge</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe De Carottes Et Gingembre" data-en="Carrot Soup And Ginger">Soupe De Carottes Et Gingembre</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe De Légume" data-en="Vegetables Soup">Soupe De Légume</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe De Carottes" data-en="Carrot Soup">Soupe De Carottes</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe à l&#x27;oignon gratinée" data-en="French onion soup">Soupe à l&#x27;oignon gratinée</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe de boeuf" data-en="Beef soup">Soupe de boeuf</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Soupe De Tomate" data-en="Tomato Soup">Soupe De Tomate</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="coldstarters"></span>
+						<span data-fr="Entrées froides" data-en="Cold starters">Entrées froides</span>
+						<span class="prep-time" data-fr="15 min" data-en="15 min">15 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade Du Chef" data-en="Chef’s Salad">Salade Du Chef</td>
+					<td class="item-price" data-fr="45,000 FBU" data-en="45,000 FBU">45,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade César Au Poulet" data-en="Chicken Cesar Salad">Salade César Au Poulet</td>
+					<td class="item-price" data-fr="45,000 FBU" data-en="45,000 FBU">45,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade Grecque" data-en="Greek Salad">Salade Grecque</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade au thon" data-en="Tuna salad">Salade au thon</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade Mixte" data-en="Mixed Salad">Salade Mixte</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade César" data-en="Cesar Salad">Salade César</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade verte" data-en="Green salad">Salade verte</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Avocat Vinaigrette" data-en="Avocado Vinaigrette">Avocat Vinaigrette</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="chicken"></span>
+						<span data-fr="Poulet" data-en="Chicken">Poulet</span>
+						<span class="prep-time" data-fr="30 min" data-en="30 min">30 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Poulet Sénégalais Entier" data-en="Whole Senegalese Chicken">Poulet Sénégalais Entier</td>
+					<td class="item-price" data-fr="200,000 FBU" data-en="200,000 FBU">200,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Poulet Grille Entier" data-en="Whole Grilled Chicken">Poulet Grille Entier</td>
+					<td class="item-price" data-fr="170,000 FBU" data-en="170,000 FBU">170,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/2 Poulet Sénégalais" data-en="1/2 Senegalese Chicken">1/2 Poulet Sénégalais</td>
+					<td class="item-price" data-fr="120,000 FBU" data-en="120,000 FBU">120,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cordon Bleu Au Poulet" data-en="Chicken Cordon Bleu">Cordon Bleu Au Poulet</td>
+					<td class="item-price" data-fr="120,000 FBU" data-en="120,000 FBU">120,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Escalope De Poulet" data-en="Chicken Cutlet">Escalope De Poulet</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/2 Poulet Grille" data-en="1/2grilled Chicken">1/2 Poulet Grille</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Poulet Kfc" data-en="Kfc Chicken">Poulet Kfc</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Émincé de poulet aux champignons et oignons" data-en="Sliced chicken with mushrooms and onions">Émincé de poulet aux champignons et oignons</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Emince De Poulet Aux Legumes" data-en="Veggie Sliced Chicken">Emince De Poulet Aux Legumes</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Poulet Au Curry" data-en="Chicken Curry">Poulet Au Curry</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Blanc De Poulet Barbecue" data-en="Barbecue Chicken Breast">Blanc De Poulet Barbecue</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thai Riz Saute Au Poulet" data-en="Fried Rice With Chicken">Thai Riz Saute Au Poulet</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Brochette De Poulet" data-en="Chicken Skewer">Brochette De Poulet</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/4 Poulet Grille" data-en="1/4 Grilled Chicken">1/4 Poulet Grille</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Nuggets de poulet" data-en="Chicken nuggets">Nuggets de poulet</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="pork"></span>
+						<span data-fr="Porc" data-en="Pork">Porc</span>
+						<span class="prep-time" data-fr="30 min" data-en="30 min">30 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Côte De Porc Caramélisée" data-en="Caramelized Pork Chop">Côte De Porc Caramélisée</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet de porc" data-en="Pork fillet">Filet de porc</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thai Riz Saute Au Porc" data-en="Thai Fried Pork Rice">Thai Riz Saute Au Porc</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Côtelette De Porc Sauce Au Choix" data-en="Pork Chop With Sauce Or Your Choice">Côtelette De Porc Sauce Au Choix</td>
+					<td class="item-price" data-fr="85,000 FBU" data-en="85,000 FBU">85,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Côte De Porc A L’ananas" data-en="Pork Chop With Pineapple">Côte De Porc A L’ananas</td>
+					<td class="item-price" data-fr="85,000 FBU" data-en="85,000 FBU">85,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Côtelette De Porc Grillé" data-en="Grilled Pork Chop">Côtelette De Porc Grillé</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="rabbit"></span>
+						<span data-fr="Lapin" data-en="Rabbit">Lapin</span>
+						<span class="prep-time" data-fr="30 min" data-en="30 min">30 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Lapin Entier Grille" data-en="Whole Grilled Rabbit">Lapin Entier Grille</td>
+					<td class="item-price" data-fr="140,000 FBU" data-en="140,000 FBU">140,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/2 Lapin Grille" data-en="1/2 Grilled Rabbit">1/2 Lapin Grille</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/4 Lapin Grille" data-en="1/4 Grilled Rabbit">1/4 Lapin Grille</td>
+					<td class="item-price" data-fr="45,000 FBU" data-en="45,000 FBU">45,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="beef"></span>
+						<span data-fr="Bœuf" data-en="Beef">Bœuf</span>
+						<span class="prep-time" data-fr="30 min" data-en="30 min">30 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Boeuf Grille" data-en="Grilled Beef Filet">Filet De Boeuf Grille</td>
+					<td class="item-price" data-fr="75,000 FBU" data-en="75,000 FBU">75,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Steak T-Bone" data-en="T-Bone Steak">Steak T-Bone</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet de boeuf sizzling" data-en="Sizzling beef filet">Filet de boeuf sizzling</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Boeuf Sauce Au Choix" data-en="Grilled Beef Filet With Choice of Sauce">Filet De Boeuf Sauce Au Choix</td>
+					<td class="item-price" data-fr="85,000 FBU" data-en="85,000 FBU">85,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Riz Sauté Aux Legumes et Boeuf" data-en="Fried Rice with Beef and Vegetables">Riz Sauté Aux Legumes et Boeuf</td>
+					<td class="item-price" data-fr="85,000 FBU" data-en="85,000 FBU">85,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thai Riz Sauté Au Boeuf" data-en="Thai Beef Fried Rice">Thai Riz Sauté Au Boeuf</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Cordon bleu au boeuf" data-en="Beef cordon bleu">Cordon bleu au boeuf</td>
+					<td class="item-price" data-fr="120,000 FBU" data-en="120,000 FBU">120,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Escalope de boeuf" data-en="Beef cutlet">Escalope de boeuf</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Emince De Boeuf" data-en="Sliced Beef">Emince De Boeuf</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Medaillon De Boeuf" data-en="Beef Medallion">Medaillon De Boeuf</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Brochette De Boeuf" data-en="Beef Skewer">Brochette De Boeuf</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="goat"></span>
+						<span data-fr="Chèvre" data-en="Goat">Chèvre</span>
+						<span class="prep-time" data-fr="30 min" data-en="30 min">30 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Patte de chèvre (paire)" data-en="Goat leg (pair)">Patte de chèvre (paire)</td>
+					<td class="item-price" data-fr="180,000 FBU" data-en="180,000 FBU">180,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Michopo spécial (chèvre)" data-en="Special michopo (goat)">Michopo spécial (chèvre)</td>
+					<td class="item-price" data-fr="110,000 FBU" data-en="110,000 FBU">110,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Patte De Chèvre (Pièce)" data-en="Goat Leg (Piece)">Patte De Chèvre (Pièce)</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Ragout De Chèvre" data-en="Goat Stew">Ragout De Chèvre</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Brochette De Chèvre" data-en="Goat Skewer">Brochette De Chèvre</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="fish"></span>
+						<span data-fr="Nos poissons" data-en="Our fish">Nos poissons</span>
+						<span class="prep-time" data-fr="30 min, 45 min et 1 h" data-en="30 min, 45 min and 1 hour">30 min, 45 min et 1 h</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kuhe Entier Grand" data-en="Whole Kuhe Large">Kuhe Entier Grand</td>
+					<td class="item-price" data-fr="450,000 FBU" data-en="450,000 FBU">450,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kuhe Entier Moyen" data-en="Whole Kuhe Medium">Kuhe Entier Moyen</td>
+					<td class="item-price" data-fr="350,000 FBU" data-en="350,000 FBU">350,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Kuhe Entier Petit" data-en="Whole Kuhe Small">Kuhe Entier Petit</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mukeke Désossé" data-en="Boneless Mukeke">Mukeke Désossé</td>
+					<td class="item-price" data-fr="110,000 FBU" data-en="110,000 FBU">110,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Sangala Gratiné" data-en="Sangala Fillet Gratin">Filet De Sangala Gratiné</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Sangala En Papillote" data-en="Sangala Fillet In Papillote">Filet De Sangala En Papillote</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet de poisson nature avec pommes de terre ou bananes vertes et légumes" data-en="Plain fish fillet with potatoes or green bananas and vegetables">Filet de poisson nature avec pommes de terre ou bananes vertes et légumes</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mukeke Entier" data-en="Whole Mukeke">Mukeke Entier</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Thai Filet De Capitaine Au Gingembre Et Lait De Cacao" data-en="Capitaine Ginger Fillet With Cacao Milk">Thai Filet De Capitaine Au Gingembre Et Lait De Cacao</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet de poisson sizzling" data-en="Sizzling fish filet">Filet de poisson sizzling</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Capitaine Sauce Au Choix" data-en="Capitain Fillet With Choice Of Sauce">Filet De Capitaine Sauce Au Choix</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Sangala Sauce Au Choix" data-en="Sangala Fillet With Choice Of Sauce">Filet De Sangala Sauce Au Choix</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Brochette De Poisson" data-en="Fish Skewer">Brochette De Poisson</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet Inonzi" data-en="Inonzi Fillet">Filet Inonzi</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Emince De Sangala" data-en="Sangala Sliced">Emince De Sangala</td>
+					<td class="item-price" data-fr="90,000 FBU" data-en="90,000 FBU">90,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Capitaine Grillé" data-en="Grilled Capitain Fillet">Filet De Capitaine Grillé</td>
+					<td class="item-price" data-fr="85,000 FBU" data-en="85,000 FBU">85,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Filet De Sangala Grillé" data-en="Grilled Sangala Fillet">Filet De Sangala Grillé</td>
+					<td class="item-price" data-fr="85,000 FBU" data-en="85,000 FBU">85,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="seafood"></span>
+						<span data-fr="Fruits de mer" data-en="Seafood">Fruits de mer</span>
+						<span class="prep-time" data-fr="30 min" data-en="30 min">30 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Steak De Saumon" data-en="Salmon Steak">Steak De Saumon</td>
+					<td class="item-price" data-fr="300,000 FBU" data-en="300,000 FBU">300,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Langouste Grillé Au Beurre Percile" data-en="Grilled Lobster With Parsley Butter">Langouste Grillé Au Beurre Percile</td>
+					<td class="item-price" data-fr="180,000 FBU" data-en="180,000 FBU">180,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Crevette A L’ail Et Jus De Citron" data-en="Shrimp With Garlic And Lemon Juice">Crevette A L’ail Et Jus De Citron</td>
+					<td class="item-price" data-fr="150,000 FBU" data-en="150,000 FBU">150,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Calamar Au Beurre Et Jus De Citron" data-en="Squid With Butter And Lemon Juice">Calamar Au Beurre Et Jus De Citron</td>
+					<td class="item-price" data-fr="150,000 FBU" data-en="150,000 FBU">150,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade De Saumon Fumé" data-en="Smoked Salmon Salad">Salade De Saumon Fumé</td>
+					<td class="item-price" data-fr="120,000 FBU" data-en="120,000 FBU">120,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="pastas"></span>
+						<span data-fr="Nos pâtes" data-en="Our pastas">Nos pâtes</span>
+						<span class="prep-time" data-fr="25 min" data-en="25 min">25 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tagliatelle au poulet avec sauce blanche" data-en="Chicken Taglitelle with white sauce">Tagliatelle au poulet avec sauce blanche</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Spaghetti Au Saumon Fumeé" data-en="Spaghetti With Smoked Salmon">Spaghetti Au Saumon Fumeé</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tagliatelle aux legumes avec sauce rouge" data-en="Vegetables tagliatelle with red sauce">Tagliatelle aux legumes avec sauce rouge</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Spaghetti Au Poulet Sauce Au Choix" data-en="Spaghetti With Chicken Choice Of Sauce">Spaghetti Au Poulet Sauce Au Choix</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Lasagne De Bœuf Ou Aux Legumes" data-en="Beef Or Vegetables Lasagne">Lasagne De Bœuf Ou Aux Legumes</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Spaghetti Carbonara" data-en="Spaghetti Carbonara">Spaghetti Carbonara</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Spaghetti Bolognaise" data-en="Spaghetti Bolognese">Spaghetti Bolognaise</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Spaghetti Aux Légumes" data-en="Spaghetti With Vegetables">Spaghetti Aux Légumes</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="pizza"></span>
+						<span data-fr="Nos pizzas" data-en="Our pizzas">Nos pizzas</span>
+						<span class="prep-time" data-fr="20 min" data-en="20 min">20 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza Eden Garden (sauce tomate, poulet, champignon, saucisson, olive noire, jambon, oignon, viande hachée et fromage)" data-en="Eden Garden pizza (tomato sauce, chicken, mushroom, sausage, black olive, ham, onion, minced meat and cheese)">Pizza Eden Garden (sauce tomate, poulet, champignon, saucisson, olive noire, jambon, oignon, viande hachée et fromage)</td>
+					<td class="item-price" data-fr="100,000 FBU" data-en="100,000 FBU">100,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza tikka au poulet (sauce tikka, poulet, champignon, jambon, oignon, poivron, saucisson et mozzarella)" data-en="Chicken tikka pizza (tikka sauce, chicken, mushroom, ham, onion, pepper, sausage and mozzarella)">Pizza tikka au poulet (sauce tikka, poulet, champignon, jambon, oignon, poivron, saucisson et mozzarella)</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza Kila Kitu (proposition du chef)" data-en="Kila Kitu pizza (chef&#x27;s suggestion)">Pizza Kila Kitu (proposition du chef)</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza 4 saisons (sauce tomate, champignon, saucisson, jambon et poulet)" data-en="Four seasons pizza (tomato sauce, mushroom, sausage, ham and chicken)">Pizza 4 saisons (sauce tomate, champignon, saucisson, jambon et poulet)</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza Mafioso (sauce tomate, jambon, champignon, oignon et fromage)" data-en="Mafioso pizza (tomato sauce, ham, mushroom, onion and cheese)">Pizza Mafioso (sauce tomate, jambon, champignon, oignon et fromage)</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza au poulet et champignon (sauce tomate, poulet, champignon, oignon, poivron et fromage)" data-en="Chicken and mushroom pizza (tomato sauce, chicken, mushroom, onion, pepper and cheese)">Pizza au poulet et champignon (sauce tomate, poulet, champignon, oignon, poivron et fromage)</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza au thon (sauce tomate, thon, oignon et fromage)" data-en="Tuna pizza (tomato sauce, tuna, onion and cheese)">Pizza au thon (sauce tomate, thon, oignon et fromage)</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza Fiesta mexicaine (sauce tomate, oignon, poivron, viande hachée et fromage)" data-en="Mexican Fiesta pizza (tomato sauce, onion, pepper, minced meat and cheese)">Pizza Fiesta mexicaine (sauce tomate, oignon, poivron, viande hachée et fromage)</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza steak de bœuf et champignon (sauce tomate, champignon, oignon, poivron et steak)" data-en="Beef steak and mushroom pizza (tomato sauce, mushroom, onion, pepper and steak)">Pizza steak de bœuf et champignon (sauce tomate, champignon, oignon, poivron et steak)</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza Tropicana Chicken (sauce sweet chili, ananas, poivron, poulet et fromage)" data-en="Tropicana Chicken pizza (sweet chili sauce, pineapple, pepper, chicken and cheese)">Pizza Tropicana Chicken (sauce sweet chili, ananas, poivron, poulet et fromage)</td>
+					<td class="item-price" data-fr="70,000 FBU" data-en="70,000 FBU">70,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza hawaïenne (sauce tomate, ananas et jambon)" data-en="Hawaiian pizza (tomato sauce, pineapple and ham)">Pizza hawaïenne (sauce tomate, ananas et jambon)</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza végétarienne (sauce tomate, oignons, champignon, courgette, maïs, poivron, olive noire et tomate)" data-en="Vegetable pizza (tomato sauce, onions, mushroom, zucchini, sweet corn, pepper, black olive and tomato)">Pizza végétarienne (sauce tomate, oignons, champignon, courgette, maïs, poivron, olive noire et tomate)</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pizza margherita (sauce tomate, basilic et mozzarella)" data-en="Margherita pizza (tomato sauce, basil and mozzarella)">Pizza margherita (sauce tomate, basilic et mozzarella)</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="sandwich"></span>
+						<span data-fr="Sandwichs, burgers et snacks" data-en="Sandwiches, burgers and snacks">Sandwichs, burgers et snacks</span>
+						<span class="prep-time" data-fr="20 min" data-en="20 min">20 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sandwich vegetarien" data-en="Vegetable sandwich">Sandwich vegetarien</td>
+					<td class="item-price" data-fr="30,000 FBU" data-en="30,000 FBU">30,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Club sandwich" data-en="Club sandwich">Club sandwich</td>
+					<td class="item-price" data-fr="45,000 FBU" data-en="45,000 FBU">45,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sandwich au steak de boeuf" data-en="Beef steak sandwich">Sandwich au steak de boeuf</td>
+					<td class="item-price" data-fr="45,000 FBU" data-en="45,000 FBU">45,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Croque-monsieur" data-en="Croque monsieur">Croque-monsieur</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Croque-madame" data-en="Croque madame">Croque-madame</td>
+					<td class="item-price" data-fr="45,000 FBU" data-en="45,000 FBU">45,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sandwich au poulet" data-en="Chicken sandwich">Sandwich au poulet</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Hamburger de boeuf" data-en="Beef burger">Hamburger de boeuf</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Hamburger double de boeuf ou poulet" data-en="Beef or chicken bouble burger">Hamburger double de boeuf ou poulet</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Toast au thon" data-en="Tuna toast">Toast au thon</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Quesadillas de boeuf ou poulet" data-en="Beef or checken Quesadillas">Quesadillas de boeuf ou poulet</td>
+					<td class="item-price" data-fr="80,000 FBU" data-en="80,000 FBU">80,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="speciality"></span>
+						<span data-fr="Spécialités Eden Garden" data-en="Eden Garden specialities">Spécialités Eden Garden</span>
+						<span class="prep-time" data-fr="45 min" data-en="45 min">45 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Planche mixte de viandes (1/2 poulet, 1/2 kg porc, 1/2 lapin, 1/2 patte de chèvre)" data-en="Mixed meat platter (1/2 chicken, 1/2 kg pork, 1/2 rabbit, 1/2 goat leg)">Planche mixte de viandes (1/2 poulet, 1/2 kg porc, 1/2 lapin, 1/2 patte de chèvre)</td>
+					<td class="item-price" data-fr="400,000 FBU" data-en="400,000 FBU">400,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Planche viande rouge 4 personnes (1 kg steak de bœuf, 1 patte de chèvre)" data-en="Red meat platter for 4 (1 kg beef steak, 1 goat leg)">Planche viande rouge 4 personnes (1 kg steak de bœuf, 1 patte de chèvre)</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Planche viande blanche (1/2 poulet, 1/2 kg porc, 1/2 lapin)" data-en="White meat platter (1/2 chicken, 1/2 kg pork, 1/2 rabbit)">Planche viande blanche (1/2 poulet, 1/2 kg porc, 1/2 lapin)</td>
+					<td class="item-price" data-fr="250,000 FBU" data-en="250,000 FBU">250,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/2 planche viande rouge (1/2 kg steak de bœuf, 1/2 patte de chèvre)" data-en="Half red meat platter (1/2 kg beef steak, 1/2 goat leg)">1/2 planche viande rouge (1/2 kg steak de bœuf, 1/2 patte de chèvre)</td>
+					<td class="item-price" data-fr="150,000 FBU" data-en="150,000 FBU">150,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="1/2 planche viande blanche (1/4 poulet, 1/4 kg porc et 1/4 lapin)" data-en="Half white meat platter (1/4 chicken, 1/4 kg pork and 1/4 rabbit)">1/2 planche viande blanche (1/4 poulet, 1/4 kg porc et 1/4 lapin)</td>
+					<td class="item-price" data-fr="150,000 FBU" data-en="150,000 FBU">150,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="sides"></span>
+						<span data-fr="Accompagnements en portion" data-en="Side portions">Accompagnements en portion</span>
+						<span class="prep-time" data-fr="10 min" data-en="10 min">10 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pomme Chemise" data-en="Jacket Potatoes">Pomme Chemise</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pommes ou bananes sautées aux oignons" data-en="Sautéed potatoes or bananas with onions">Pommes ou bananes sautées aux oignons</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Bananes Plantains" data-en="Plantains">Bananes Plantains</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Riz Aux Légumes" data-en="Vegetables Rice">Riz Aux Légumes</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pommes Ou Bananes Frite" data-en="Potatoes Or Bananas Fries">Pommes Ou Bananes Frite</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pommes ou bananes nature" data-en="Plain potatoes or bananas">Pommes ou bananes nature</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Riz Blancs" data-en="White Rice">Riz Blancs</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Riz cantonais (saucisson ou jambon)" data-en="Cantonese rice (sausage or ham)">Riz cantonais (saucisson ou jambon)</td>
+					<td class="item-price" data-fr="60,000 FBU" data-en="60,000 FBU">60,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Foufou (maïs, manioc, blé, sorgho ou mélange)" data-en="Fufu (corn, cassava, wheat, sorghum or mix)">Foufou (maïs, manioc, blé, sorgho ou mélange)</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chapati" data-en="Chapati">Chapati</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="vegetables"></span>
+						<span data-fr="Légumes par portion" data-en="Vegetable portions">Légumes par portion</span>
+						<span class="prep-time" data-fr="10 min" data-en="10 min">10 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Epinards" data-en="Spinach">Epinards</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Petits pois avec carottes et oignons" data-en="Peas with carrots and onions">Petits pois avec carottes et oignons</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Légumes Mixtes" data-en="Mixt Vegetables">Légumes Mixtes</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Haricot Frais" data-en="Fresh Beans">Haricot Frais</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Lenga lenga" data-en="Lenga lenga">Lenga lenga</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="sauces"></span>
+						<span data-fr="Sauces en portion" data-en="Sauce portions">Sauces en portion</span>
+						<span class="prep-time" data-fr="15 min" data-en="15 min">15 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sauce Champignon Crème" data-en="Mushroom Creme Sauce">Sauce Champignon Crème</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sauce Bolognaise" data-en="Bolognaise Sauce">Sauce Bolognaise</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sauce Champignon Nature" data-en="Mushroom Plane Sauce">Sauce Champignon Nature</td>
+					<td class="item-price" data-fr="18,000 FBU" data-en="18,000 FBU">18,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Sauce provençale" data-en="Provençal sauce">Sauce provençale</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="dessert"></span>
+						<span data-fr="Nos desserts" data-en="Our desserts">Nos desserts</span>
+						<span class="prep-time" data-fr="15 min" data-en="15 min">15 min</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tarte aux fruits 8 personnes" data-en="Fruit tart for 8 people">Tarte aux fruits 8 personnes</td>
+					<td class="item-price" data-fr="270,000 FBU" data-en="270,000 FBU">270,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Crêpe à la Comédie-Française" data-en="Comédie-Française crêpe">Crêpe à la Comédie-Française</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Crêpe flambée" data-en="Flambéed crêpe">Crêpe flambée</td>
+					<td class="item-price" data-fr="50,000 FBU" data-en="50,000 FBU">50,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chocolat Fondant" data-en="Fondant Chocolate">Chocolat Fondant</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Chocolat Brownie" data-en="Chocolate Brownie">Chocolat Brownie</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Dame Blanche" data-en="Dame Blanche">Dame Blanche</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mini tarte aux fruits ou au citron" data-en="Mini fruit or lemon tart">Mini tarte aux fruits ou au citron</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Carre De Gâteau A La Vanille" data-en="Square Of Vanilla Cake">Carre De Gâteau A La Vanille</td>
+					<td class="item-price" data-fr="35,000 FBU" data-en="35,000 FBU">35,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tranche Des Fruits" data-en="Fruits Slices Plate">Tranche Des Fruits</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Salade De Fruits De Saison" data-en="Saisonna Fruit Salad">Salade De Fruits De Saison</td>
+					<td class="item-price" data-fr="25,000 FBU" data-en="25,000 FBU">25,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Crème glacée (chocolat, vanille ou fraise), la boule" data-en="Ice cream (chocolate, vanilla or strawberry), per scoop">Crème glacée (chocolat, vanille ou fraise), la boule</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Crêpe nature" data-en="Plain crêpe">Crêpe nature</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pomme Fruit Frais" data-en="Apple Fresh Fruit">Pomme Fruit Frais</td>
+					<td class="item-price" data-fr="15,000 FBU" data-en="15,000 FBU">15,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="section-title" colspan="2">
+						<span class="menu-anchor" id="bakery"></span>
+						<span data-fr="Pâtisserie et boulangerie" data-en="Pastry and bakery">Pâtisserie et boulangerie</span>
+						<span class="prep-time" data-fr="24 h à l&#x27;avance" data-en="24 hours in advance">24 h à l&#x27;avance</span>
+					</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Tarte aux fruits ou au citron 8 personnes" data-en="Fruit or lemon tart for 8 people">Tarte aux fruits ou au citron 8 personnes</td>
+					<td class="item-price" data-fr="270,000 FBU" data-en="270,000 FBU">270,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Mini tartes aux fruits" data-en="Mini fruit tarts">Mini tartes aux fruits</td>
+					<td class="item-price" data-fr="40,000 FBU" data-en="40,000 FBU">40,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pain carré Eden Garden" data-en="Eden Garden square bread">Pain carré Eden Garden</td>
+					<td class="item-price" data-fr="20,000 FBU" data-en="20,000 FBU">20,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Croissant Eden Garden" data-en="Eden Garden croissant">Croissant Eden Garden</td>
+					<td class="item-price" data-fr="12,000 FBU" data-en="12,000 FBU">12,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pain au chocolat Eden Garden" data-en="Eden Garden chocolate bread">Pain au chocolat Eden Garden</td>
+					<td class="item-price" data-fr="8,000 FBU" data-en="8,000 FBU">8,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Baguette Eden Garden" data-en="Eden Garden baguette">Baguette Eden Garden</td>
+					<td class="item-price" data-fr="5,000 FBU" data-en="5,000 FBU">5,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pain hamburger Eden Garden" data-en="Eden Garden burger bun">Pain hamburger Eden Garden</td>
+					<td class="item-price" data-fr="5,000 FBU" data-en="5,000 FBU">5,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pain rond gris Eden Garden" data-en="Eden Garden round brown bread">Pain rond gris Eden Garden</td>
+					<td class="item-price" data-fr="3,000 FBU" data-en="3,000 FBU">3,000 FBU</td>
+				</tr>
+				<tr>
+					<td class="item-name" data-fr="Pain rond blanc Eden Garden" data-en="Eden Garden round white bread">Pain rond blanc Eden Garden</td>
+					<td class="item-price" data-fr="2,000 FBU" data-en="2,000 FBU">2,000 FBU</td>
+				</tr>
+				</table>
 			</div>
 		</div>
 	</div>
-	<script>
-		(function () {
-			const table = document.querySelector(".food-menu .menu-body table");
-			if (!table) return;
 
-			const rows = Array.from(table.querySelectorAll("tr"));
-			const hasDigit = (value) => /\d/.test(value);
-			const normalize = (value) => value.replace(/\s+/g, " ").trim();
-			const normalizeKey = (value) =>
-				normalize(value)
-					.toLowerCase()
-					.normalize("NFD")
-					.replace(/[\u0300-\u036f]/g, "");
-			const hasImage = (html) => /<img\b/i.test(html || "");
-			const cleanTitle = (value) =>
-				normalize(value)
-					.replace(/\s*\/?\s*(godet|bouteille)\s*(\/\s*(godet|bouteille)\s*)*/gi, "")
-					.replace(/\s*\/\s*$/, "")
-					.trim();
-			const formatPrice = (prices) => {
-				if (!prices.length) return "";
-				const joined = prices.join(" / ");
-				return /fbu$/i.test(joined) ? joined : `${joined} FBU`;
-			};
-			const titleAnchorRules = [
-				{ test: /entrees?\s+chaudes?|hot\s+starters?/, id: "hotstarters" },
-				{ test: /entrees?\s+froides?|colds?\s+starters?/, id: "coldstarters" },
-				{ test: /africains?|local\s+delicacy/, id: "localdelicacy" },
-				{ test: /tapas|amuses?\s+bouches?/, id: "tapas" },
-				{ test: /pates?|pasta|pizza|pizzeria/, id: "pastas" },
-				{ test: /sandwich|burger|omelette/, id: "sandwich" },
-				{ test: /porcs?|porks?|fruits?\s+de\s+mer|sea\s+foods?/, id: "pork" },
-				{ test: /poissons?|fish|poulet|chicken/, id: "fish" },
-				{ test: /chevre|goat|boeuf|b[œo]uf|beef/, id: "beef" },
-				{ test: /lapins?|rabbit/, id: "rabbit" },
-				{ test: /specialite|eden\s+garden\s+speciality/, id: "speciality" },
-				{ test: /desserts?|portions?/, id: "dessert" },
-				{ test: /cafes?|coffee|thes?|tea|boissons?\s+chaudes?/, id: "coffee" },
-				{ test: /jus\s+frais|fresh\s+juices?|milkshakes?|smoothies?/, id: "juice" },
-			];
-
-			rows.forEach((row) => {
-				const cells = Array.from(row.querySelectorAll("td"));
-				if (!cells.length) return;
-
-				const cellData = cells.map((td) => ({
-					text: normalize(td.textContent || ""),
-					html: td.innerHTML.trim(),
-				}));
-
-				const nonEmpty = cellData
-					.map((cell, index) => ({ ...cell, index }))
-					.filter((cell) => cell.text.length > 0 && !hasImage(cell.html));
-
-				if (!nonEmpty.length) {
-					row.remove();
-					return;
-				}
-
-				const firstCell = nonEmpty[0];
-				const firstKey = normalizeKey(cleanTitle(firstCell.text));
-				const priceValues = nonEmpty
-					.slice(1)
-					.map((cell) => cell.text)
-					.filter((text) => hasDigit(text));
-
-				const titleLike =
-					nonEmpty.length === 1 ||
-					(!priceValues.length &&
-						/(nos|entrees?|plats?|amuses?|pates?|sandwich|burgers?|omelettes?|porcs?|sea\s+foods?|poissons?|poulet|chevre|boeuf|b[œo]uf|lapins?|specialite|desserts?|cafes?|thes?|jus)/i.test(
-							firstKey
-						));
-
-				row.innerHTML = "";
-
-				if (titleLike) {
-					const td = document.createElement("td");
-					td.className = "section-title";
-					td.colSpan = 2;
-					const existingAnchor = cells[0].querySelector(".menu-anchor");
-					if (existingAnchor) {
-						td.appendChild(existingAnchor.cloneNode(true));
-					}
-					const matchedRule = titleAnchorRules.find((rule) =>
-						rule.test.test(firstKey)
-					);
-					if (matchedRule) {
-						const span = document.createElement("span");
-						span.id = matchedRule.id;
-						span.className = "menu-anchor";
-						td.appendChild(span);
-					}
-					td.appendChild(document.createTextNode(cleanTitle(firstCell.text)));
-					row.appendChild(td);
-					return;
-				}
-
-				if (!priceValues.length) {
-					row.remove();
-					return;
-				}
-
-				const nameTd = document.createElement("td");
-				nameTd.className = "item-name";
-				nameTd.innerHTML = firstCell.html;
-
-				const priceTd = document.createElement("td");
-				priceTd.className = "item-price";
-				priceTd.textContent = formatPrice(priceValues);
-
-				row.appendChild(nameTd);
-				row.appendChild(priceTd);
-			});
-		})();
-	</script>
+	<script src="js/lang.js"></script>
 </body>
 </html>

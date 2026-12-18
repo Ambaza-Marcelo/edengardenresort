@@ -3,20 +3,26 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<title>APARTMENT MENU - Eden Garden Resort</title>
+	<title data-fr="Appartement - Eden Garden Resort" data-en="Apartment - Eden Garden Resort">Appartement - Eden Garden Resort</title>
 	<link rel="stylesheet" type="text/css" href="css/style.css">
 	<style>
 		.apt-images {
 			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-			gap: 15px;
+			grid-template-columns: 1fr 1fr 1.45fr 1fr;
+			gap: 12px;
 			margin: 20px 0;
+			align-items: stretch;
 		}
 		.apt-images img {
 			width: 100%;
-			height: auto;
+			height: 230px;
+			object-fit: cover;
+			object-position: center;
 			border-radius: 8px;
 			box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+		}
+		.apt-images img.apt-bed {
+			object-position: center 68%;
 		}
 		.apt-description {
 			background-color: #f9f9f9;
@@ -38,15 +44,103 @@
 			margin: 10px 0;
 			font-size: clamp(13px, 2vw, 16px);
 		}
+		.price-row {
+			display: flex;
+			align-items: center;
+			flex-wrap: wrap;
+			gap: 10px;
+			margin-top: 8px;
+		}
+		.price-was {
+			color: #6b7280;
+			text-decoration: line-through;
+			font-size: clamp(16px, 2.4vw, 20px);
+			font-weight: 700;
+		}
 		.price-highlight {
 			background-color: #027789;
 			color: #fff;
 			padding: 10px 15px;
 			border-radius: 5px;
 			display: inline-block;
-			margin-top: 10px;
+			margin-top: 0;
 			font-weight: bold;
 			font-size: clamp(14px, 2.5vw, 18px);
+		}
+		.apt-prices {
+			width: 100%;
+			border-collapse: collapse;
+			margin: 14px 0 6px;
+			background: #fff;
+			border-radius: 10px;
+			overflow: hidden;
+		}
+		.apt-prices caption {
+			text-align: left;
+			font-weight: 700;
+			color: #027789;
+			padding: 0 0 8px;
+		}
+		.apt-prices td {
+			padding: 10px 12px;
+			border-top: 1px solid #e5eef0;
+			font-size: 15px;
+		}
+		.apt-prices td:last-child {
+			text-align: right;
+			font-weight: 700;
+			white-space: nowrap;
+		}
+		.apt-kicker {
+			color: #027789;
+			font-size: 13px;
+			font-weight: 700;
+			letter-spacing: 0.04em;
+			text-transform: uppercase;
+			margin-bottom: 6px;
+		}
+		.apt-facts {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+			margin: 16px 0;
+		}
+		.apt-facts span {
+			background: #e7f4f6;
+			color: #035d6b;
+			border-radius: 999px;
+			padding: 6px 12px;
+			font-size: 13px;
+			font-weight: 700;
+		}
+		.apt-amenities {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+			gap: 8px;
+			margin: 12px 0 4px;
+			padding: 0;
+			list-style: none;
+		}
+		.apt-amenities li {
+			background: #fff;
+			border: 1px solid #d7e6e8;
+			border-radius: 10px;
+			padding: 10px 12px;
+			margin: 0;
+		}
+		.airbnb-link {
+			display: inline-block;
+			background: #ff5a5f;
+			color: #fff;
+			padding: 12px 18px;
+			border-radius: 25px;
+			margin: 16px 8px 0 0;
+			text-decoration: none;
+			font-weight: 700;
+		}
+		.airbnb-link:hover {
+			background: #e0484d;
+			color: #fff;
 		}
 		.back-link {
 			display: inline-block;
@@ -56,23 +150,39 @@
 			border-radius: 25px;
 			margin: 20px;
 			text-decoration: none;
-			transition: background-color 0.3s ease;
 		}
 		.back-link:hover {
 			background-color: #035d6b;
 		}
 		@media (max-width: 768px) {
 			.apt-images {
-				grid-template-columns: repeat(2, 1fr);
+				grid-template-columns: 1fr 1fr;
 				gap: 10px;
+			}
+			.apt-images img {
+				height: 180px;
+			}
+			.apt-images img.apt-bed {
+				grid-column: 1 / -1;
+				height: 240px;
+				object-position: center 62%;
 			}
 			.apt-description {
 				padding: 15px;
+			}
+			.apt-prices td {
+				display: table-cell !important;
+				width: auto !important;
 			}
 		}
 		@media (max-width: 480px) {
 			.apt-images {
 				grid-template-columns: 1fr;
+			}
+			.apt-images img,
+			.apt-images img.apt-bed {
+				height: 210px;
+				grid-column: auto;
 			}
 			.apt-description {
 				padding: 10px;
@@ -81,42 +191,72 @@
 	</style>
 </head>
 <body>
-	<a href="index.html" class="back-link">← Retour / Back</a>
+	<a href="index.html" class="back-link" data-fr="← Retour" data-en="← Back">← Retour</a>
 	<div class="apt-menu-body">
 		<div class="apt-images">
-			<img src="images/APT1.jpg" alt="Apartment View 1">
-			<img src="images/APT3.jpg" alt="Apartment View 2">
-			<img src="images/CHAMBRE1.JPG" alt="Bedroom View">
-			<img src="images/APT4.jpg" alt="Apartment View 3">
+			<img src="images/APT1.jpg" alt="Apartment View 1" data-fr-alt="Vue de l'appartement 1" data-en-alt="Apartment view 1">
+			<img src="images/APT3.jpg" alt="Apartment View 2" data-fr-alt="Vue de l'appartement 2" data-en-alt="Apartment view 2">
+			<img class="apt-bed" src="images/CHAMBRE1.JPG" alt="Bedroom View" data-fr-alt="Vue de la chambre" data-en-alt="Bedroom view">
+			<img src="images/APT4.jpg" alt="Apartment View 3" data-fr-alt="Vue de l'appartement 3" data-en-alt="Apartment view 3">
 		</div>
 
 		<div class="apt-description">
-			<h2>🏡 Français</h2>
-			<p>Ce lieu vous offrira un vrai moment de détente. Cheminée décorative, espace chaleureux… tout est pensé pour vous faire voyager. Situé à 1km d'Eden Garden Resort, Kajaga, Chaussée d'Uvira, Bujumbura, au calme, sur une route goudronnée intérieure.</p>
-			<ul>
-				<li>3 chambres, salon, Barza, douche et toilette par chaque chambre</li>
-				<li>Cuisine Interne</li>
-				<li>Stock Interne</li>
-				<li>Réseau satellitaire de haut débit SpaceX Starlink</li>
-				<li>Système de climatisation</li>
-				<li>Télévision</li>
-			</ul>
-			<div class="price-highlight">💰 100 USD/JOUR</div>
+			<p class="apt-kicker" data-fr="Annonce Airbnb · logement entier" data-en="Airbnb listing · entire place">Annonce Airbnb · logement entier</p>
+			<h2 data-fr="Eden Garden, appartement calme et connecté" data-en="Eden Garden, quiet and connected apartment">Eden Garden, appartement calme et connecté</h2>
+			<p data-fr="Idéal pour les familles, cet appartement d'Eden Garden Resort est une retraite paisible à Kajaga, Bujumbura. Situé au calme sur une voie goudronnée, ce logement spacieux invite à ralentir. Chacune des 3 chambres dispose de sa douche et de ses toilettes privatives. Grand salon avec cheminée décorative, barza, cuisine avec réserve. L'espace est climatisé et connecté en haut débit via Starlink. Piscine et salon d'extérieur pour les moments en plein air, avec accès à la plage." data-en="Ideal for families, this Eden Garden Resort apartment is a peaceful retreat in Kajaga, Bujumbura. Set on a quiet paved road, the spacious home invites you to slow down. Each of the 3 bedrooms has its own shower and private toilet. Large living room with a decorative fireplace, barza, and a kitchen with a pantry. The space is air-conditioned and connected with high-speed Starlink internet. Pool and outdoor lounge for time outside, with beach access.">Idéal pour les familles, cet appartement d'Eden Garden Resort est une retraite paisible à Kajaga, Bujumbura. Situé au calme sur une voie goudronnée, ce logement spacieux invite à ralentir. Chacune des 3 chambres dispose de sa douche et de ses toilettes privatives. Grand salon avec cheminée décorative, barza, cuisine avec réserve. L'espace est climatisé et connecté en haut débit via Starlink. Piscine et salon d'extérieur pour les moments en plein air, avec accès à la plage.</p>
+			<div class="apt-facts">
+				<span data-fr="16 voyageurs et plus" data-en="16 guests and more">16 voyageurs et plus</span>
+				<span data-fr="17 chambres" data-en="17 bedrooms">17 chambres</span>
+				<span data-fr="17 lits" data-en="17 beds">17 lits</span>
+				<span data-fr="23 salles de bain" data-en="23 bathrooms">23 salles de bain</span>
+				<span data-fr="Arrivée dès 15:00" data-en="Check-in from 3:00 PM">Arrivée dès 15:00</span>
+			</div>
+			<div class="price-row">
+				<span class="price-was">140 €</span>
+				<div class="price-highlight" data-fr="112 € / nuit" data-en="€112 / night">112 € / nuit</div>
+			</div>
+			<p data-fr="Tarif Airbnb du 1er au 2 janvier 2027, pour 1 voyageur. Détail : 139,80 € moins une offre spéciale de 27,96 €, soit 111,84 €. Aucun frais supplémentaire." data-en="Airbnb rate for 1–2 January 2027, for 1 guest. Breakdown: €139.80 minus a €27.96 special offer, for a total of €111.84. No extra fees.">Tarif Airbnb du 1er au 2 janvier 2027, pour 1 voyageur. Détail : 139,80 € moins une offre spéciale de 27,96 €, soit 111,84 €. Aucun frais supplémentaire.</p>
+			<table class="apt-prices">
+				<caption data-fr="Autres tarifs Airbnb" data-en="Other Airbnb rates">Autres tarifs Airbnb</caption>
+				<tbody>
+					<tr>
+						<td data-fr="19–20 décembre 2026" data-en="19–20 December 2026">19–20 décembre 2026</td>
+						<td data-fr="112 € · prix initial 140 €" data-en="€112 · original price €140">112 € · prix initial 140 €</td>
+					</tr>
+					<tr>
+						<td data-fr="10–11 février 2027" data-en="10–11 February 2027">10–11 février 2027</td>
+						<td data-fr="75 € · prix initial 94 €" data-en="€75 · original price €94">75 € · prix initial 94 €</td>
+					</tr>
+					<tr>
+						<td data-fr="15–16 juillet 2027" data-en="15–16 July 2027">15–16 juillet 2027</td>
+						<td data-fr="94 €" data-en="€94">94 €</td>
+					</tr>
+				</tbody>
+			</table>
+			<p data-fr="Ces montants sont ceux affichés sur Airbnb pour 1 nuit. Ils changent selon les dates. La réservation se fait sur demande : l'hôte confirme sous 24 heures." data-en="These amounts are the prices shown on Airbnb for 1 night. They change with the dates. Booking is on request: the host confirms within 24 hours.">Ces montants sont ceux affichés sur Airbnb pour 1 nuit. Ils changent selon les dates. La réservation se fait sur demande : l'hôte confirme sous 24 heures.</p>
+			<a class="airbnb-link" href="https://www.airbnb.fr/rooms/1802384665977327611?check_in=2027-01-01&check_out=2027-01-02&adults=1" target="_blank" rel="noopener" data-fr="Réserver sur Airbnb" data-en="Book on Airbnb">Réserver sur Airbnb</a>
 		</div>
 
 		<div class="apt-description">
-			<h2>🏡 English</h2>
-			<p>This place will offer you a true moment of relaxation. Decorative fireplace, warm space... everything is designed to transport you. Located 1 km from Eden Garden Resort, Kajaga, Chaussée d'Uvira, Bujumbura, in a quiet area, on an interior paved road.</p>
-			<ul>
-				<li>3 bedrooms, living room, barza, shower and toilet in each room</li>
-				<li>Internal kitchen</li>
-				<li>Internal stock</li>
-				<li>SpaceX Starlink high-speed satellite network</li>
-				<li>Air conditioning system</li>
-				<li>Television</li>
+			<h2 data-fr="Équipements" data-en="Amenities">Équipements</h2>
+			<ul class="apt-amenities">
+				<li data-fr="Eau chaude" data-en="Hot water">Eau chaude</li>
+				<li data-fr="Cuisine équipée, réfrigérateur et cafetière" data-en="Kitchen, refrigerator and coffee maker">Cuisine équipée, réfrigérateur et cafetière</li>
+				<li data-fr="Wifi Starlink et espace de travail" data-en="Starlink Wi-Fi and dedicated workspace">Wifi Starlink et espace de travail</li>
+				<li data-fr="Climatisation et cheminée" data-en="Air conditioning and fireplace">Climatisation et cheminée</li>
+				<li data-fr="Télévision" data-en="Television">Télévision</li>
+				<li data-fr="Lave-linge et sèche-linge" data-en="Washer and dryer">Lave-linge et sèche-linge</li>
+				<li data-fr="Produits de base, cintres et fer à repasser" data-en="Essentials, hangers and iron">Produits de base, cintres et fer à repasser</li>
+				<li data-fr="Piscine" data-en="Pool">Piscine</li>
+				<li data-fr="Accès à la plage, au bord de l'eau" data-en="Beach access, waterfront">Accès à la plage, au bord de l'eau</li>
+				<li data-fr="Mobilier d'extérieur" data-en="Outdoor furniture">Mobilier d'extérieur</li>
+				<li data-fr="Stationnement gratuit sur place" data-en="Free on-site parking">Stationnement gratuit sur place</li>
+				<li data-fr="Borne de recharge pour véhicule électrique" data-en="Electric vehicle charger">Borne de recharge pour véhicule électrique</li>
+				<li data-fr="Détecteur de fumée et de monoxyde de carbone" data-en="Smoke and carbon monoxide detectors">Détecteur de fumée et de monoxyde de carbone</li>
+				<li data-fr="Caméras de surveillance extérieures" data-en="Outdoor security cameras">Caméras de surveillance extérieures</li>
 			</ul>
-			<div class="price-highlight">💰 100 USD/DAY</div>
 		</div>
 	</div>
+	<script src="js/lang.js"></script>
 </body>
 </html>

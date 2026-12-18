@@ -10,6 +10,59 @@ body {
 	font-family: Arial, Helvetica, sans-serif;
 	line-height: 1.6;
 	overflow-x: hidden;
+	background: #fff;
+	color: #111;
+}
+
+.lang-switch {
+	position: fixed;
+	top: 12px;
+	right: 12px;
+	z-index: 1000;
+	display: flex;
+	gap: 4px;
+	background: rgba(255, 255, 255, 0.95);
+	border: 1px solid #027789;
+	border-radius: 999px;
+	padding: 4px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.lang-switch button {
+	border: 0;
+	background: transparent;
+	color: #027789;
+	font-weight: 700;
+	font-size: 13px;
+	padding: 6px 10px;
+	border-radius: 999px;
+	cursor: pointer;
+}
+
+.lang-switch button.active {
+	background: #027789;
+	color: #fff;
+}
+
+.prep-time {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #e7f4f6;
+	color: #035d6b;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0;
+	text-transform: none;
+	vertical-align: middle;
+}
+
+.price-legend {
+	text-align: center;
+	color: #035d6b;
+	font-size: 13px;
+	margin: 0 0 8px;
 }
 
 /* Welcome Section */
@@ -335,6 +388,12 @@ table img {
 		padding: 8px 5px;
 		display: block;
 		width: 100%;
+	}
+
+	.food-menu .menu-body td,
+	.breakfast-menu-body td {
+		display: table-cell !important;
+		width: auto !important;
 	}
 
 	td[rowspan] {
